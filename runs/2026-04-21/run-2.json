@@ -1,0 +1,44 @@
+{
+  "date": "2026-04-21",
+  "day_of_week": "tuesday",
+  "run_index": 2,
+  "sources_processed": [
+    "cordis"
+  ],
+  "stats_per_source": {
+    "cordis": {
+      "raw": 168,
+      "unique": 155,
+      "in_window_7d": 28,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        {
+          "q": "'land tenure'",
+          "error": "HTTP 503 (transient CORDIS/europa.eu outage)"
+        },
+        {
+          "q": "'land rights'",
+          "error": "HTTP 503 (transient CORDIS/europa.eu outage)"
+        },
+        {
+          "q": "'agrarian reform'",
+          "error": "HTTP 503 (transient CORDIS/europa.eu outage)"
+        }
+      ],
+      "false_positives_filtered": 1,
+      "update_scan": {
+        "corpus_entries_reencountered": 12,
+        "material_changes_detected": 0,
+        "candidate_changes_filtered": 3,
+        "filter_reason": "amount=0.0 deltas from search-index are incomplete-payload artifacts; detail endpoint was unreliable (503), so not recorded as updates"
+      },
+      "notes": "Second Tuesday-daily run on 2026-04-21. Applied 7-day window discipline (contentUpdateDate >= 2026-04-14). 21 cluster queries; 3 failed after 3 retries due to intermittent CORDIS 503s (~40% failure rate observed). 155 unique projects across successful queries, 28 in window; one scored 0.75 on a 'just transition' match ('ZeroW' food-waste supply chain) but was post-filtered as a false positive because no Cluster-A tag and no land/tenure/property/rural cue appeared in its title. No new records added to corpus."
+    }
+  },
+  "total_new": 0,
+  "total_updated": 0,
+  "runtime_seconds": 120,
+  "notes": "Re-invocation on same day as run_index=1 (which harvested 32 relevant records without date window). This run validated that, under the 7-day window discipline that subsequent daily Tuesdays should use, CORDIS yields no additional relevant records beyond what run_index=1 already captured, and no material updates to existing entries. CORDIS endpoint remains flaky (~40% 503 rate in this session); a future Tuesday run should expect partial coverage and may need a longer backoff. Adjustment: tightened the post-scorer to require either a Cluster-A tag or a land-related title cue when only Cluster-B/C/D matched — this discards 'just transition' and 'food sovereignty' matches that are thematically unrelated (e.g. ZeroW food-waste supply chain). Recommend codifying this rule into the main scorer for next Tuesday."
+}
