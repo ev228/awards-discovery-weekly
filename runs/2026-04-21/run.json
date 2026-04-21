@@ -1,0 +1,20 @@
+{
+  "date": "2026-04-21",
+  "day_of_week": "tuesday",
+  "sources_processed": ["cordis"],
+  "stats_per_source": {
+    "cordis": {
+      "raw": 160,
+      "unique": 82,
+      "relevant": 32,
+      "new": 32,
+      "updated": 0,
+      "errors": [],
+      "notes": "Initial run, no date-window filter applied: retrieved all matching SIGNED+ONGOING projects via public CORDIS search JSON endpoint. 22 queries across clusters A, B, C, D; 160 raw hits, 82 unique projects after deduplication, 32 kept after thematic relevance scoring. Subsequent daily runs should narrow to a 7-day window."
+    }
+  },
+  "total_new": 32,
+  "total_updated": 0,
+  "runtime_seconds": 1010,
+  "notes": "First run on a fresh repository: Phase 0 scaffolding executed before harvest. Tightened keyword scoring against initial false-positive round (pure wind-energy, methodology, and unrelated socio-legal research matching on shared theoretical vocabulary). Six records landed in the 0.40-0.55 band with needs_review=true for Sunday consolidation."
+}
