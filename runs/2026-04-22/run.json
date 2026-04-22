@@ -1,0 +1,19 @@
+{
+  "date": "2026-04-22",
+  "day_of_week": "wednesday",
+  "sources_processed": ["nsf"],
+  "stats_per_source": {
+    "nsf": {
+      "raw": 228,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [],
+      "notes": "Scanned NSF Award Search API across 24 cluster-keyword queries over a 14-day window (2026-04-08 to 2026-04-22). 228 unique awards retrieved. None contained title+abstract signal matching Cluster A/B/C criteria, and no Cluster D hits passed the 0.4 relevance threshold. Spot-checked fundProgramName filters for Cultural Anthropology, Geography and Spatial Sciences, and Law and Science — the API's fundProgramName parameter did not filter as expected (returned default CAREER listings), so reliance on keyword-based retrieval was the effective strategy. NSF keyword search is loose substring matching, which inflates raw counts with false positives (e.g., 'common property' matched physical-sciences awards, 'tenure' matched faculty tenure). This appears to be a genuine empty day for the sociolegal land/property filter on NSF."
+    }
+  },
+  "total_new": 0,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Empty result for NSF is expected given the narrow sociolegal focus and the NSF directorate mix; SBE typically releases on a rolling cadence. Continuity is preserved by the 14-day overlap window and award_id dedupe on future Wednesdays."
+}
