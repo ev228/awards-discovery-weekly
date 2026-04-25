@@ -1,0 +1,53 @@
+{
+  "date": "2026-04-25",
+  "day_of_week": "saturday",
+  "sources_processed": ["idrc", "anid", "capes_cnpq"],
+  "stats_per_source": {
+    "idrc": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "https://www.idrc.ca/en/funding/funding-opportunities -> HTTP 503 (sandbox egress)",
+        "https://idrc-crdi.ca/en/projects-we-support -> faceted JS search; HTML-only fetch returns navigation chrome with no project records",
+        "https://idl-bnc-idrc.dspacedirect.org/ -> HTTP 503/403; both DSpace UI and REST search endpoints unreachable",
+        "IATI Datastore (api.iatistandard.org) -> HTTP 503 from sandbox"
+      ],
+      "notes": "partial: no project-level data harvestable. IDRC project DB is JS-rendered behind Drupal facets; the dspace REST API is blocked. Recommend acquiring an IATI Datastore API key and fetching IDRC's IATI XML via cached gateway, or migrating to the IDRC Open Data CSV exports if those are restored."
+    },
+    "anid": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "https://www.anid.cl/concursos/resultados/ -> HTTP 503",
+        "https://www.anid.cl/ -> HTTP 503",
+        "https://www.fondecyt.cl/ -> HTTP 503",
+        "https://www.conicyt.cl/* legacy paths -> HTTP 503",
+        "https://repositorio.anid.cl/ -> HTTP 503"
+      ],
+      "notes": "partial: ANID infrastructure unreachable from this run's egress on every probed host. No fallback cache available. Recommend mirroring ANID's annual resultados CSVs (when published) into a static gateway, or using the OPENDATA Fondecyt portal once its endpoint is allow-listed."
+    },
+    "capes_cnpq": {
+      "raw": 5,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "Chamada CNPq Agroecologia 01/2025 result PDF: 100+ approved proposals listed without project titles or abstracts (proponent + institution + UF + amount only). Cannot classify per-project relevance.",
+        "Chamada CNPq/MIR 18/2025 (Igualdade Racial) result PDF: 30+ proposals with 'Linha 1-8' codes but no titles/abstracts. Edital text describing the 8 linhas not retrievable (PDF link 404).",
+        "Chamada CNPq/MCTI/CONICET 43/2024 result PDF: 100+ proposals with 'Área do Conhecimento' but no titles/abstracts.",
+        "Chamada CNPq/CSIC 9/2025 result PDF: same structure, no titles.",
+        "FAPESP BV (bv.fapesp.br) -> HTTP 503",
+        "CAPES strategic programs index -> HTTP 404 / no project-level results"
+      ],
+      "notes": "partial: 5 chamadas result lists located and parsed but none contain per-project titles or abstracts. Without titles/abstracts the LATAM filter ('clearly within Cluster A or B') cannot be satisfied. Brazilian funded-project metadata with abstracts is published only via Plataforma Lattes individual CV pages, which is not a tractable harvest path. Recommend: (a) requesting access to Painel Aberto CSV bulk export from CNPq DataAbierto, or (b) shifting CAPES/CNPq harvesting target from chamada result lists to news items announcing flagship grants with full abstracts."
+    }
+  },
+  "total_new": 0,
+  "total_updated": 0,
+  "runtime_seconds": 629,
+  "notes": "Saturday LATAM run yielded zero committable records. Three contributing factors: (1) sandbox egress returns HTTP 503 for ANID/IDRC/FAPESP and IATI Datastore — confirmed across multiple hosts and headers; (2) the CNPq portal IS reachable and 5 recent chamada result PDFs were parsed, but the published result format is name+area+amount only, with no titles or abstracts, so per-project Cluster A/B classification is not possible without inventing fields; (3) IDRC's project database is rendered client-side behind Drupal facets and its DSpace mirror is blocked. Per the policy 'No inventes campos' and the LATAM-specific instruction 'captura solo adjudicaciones claramente dentro de Cluster A o B', nothing was committed. Promising signals worth surfacing in the corpus when titles become reachable: PI Joana Tereza Vaz de Moura (UFRN, Sociologia) appears as approved coordinator on both Chamada Agroecologia 01/2025 (process 441793/2025-8) and Chamada CONICET 43/2024 (process 441340/2025-3) — her published agenda is on rural movements and agrarian conflict; PI Marília De Nardin Budo (UFSC, Direito) approved on CONICET 43/2024 (process 441496/2025-3); PI Carlos Alberto Feliciano (UNESP, agrarian geography lineage) approved on Chamada Agroecologia 01/2025 (process 442056/2025-7). These should be revisited when the corresponding project abstracts surface in CNPq's Plataforma Carlos Chagas public lookup or in the awardees' Lattes CVs."
+}
