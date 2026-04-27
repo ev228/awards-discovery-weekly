@@ -1,0 +1,23 @@
+{
+  "date": "2026-04-27",
+  "day_of_week": "monday",
+  "sources_processed": [
+    "ukri_gtr"
+  ],
+  "stats_per_source": {
+    "ukri_gtr": {
+      "raw": 2897,
+      "unique": 1636,
+      "relevant": 362,
+      "in_window": 68,
+      "new": 68,
+      "updated": 0,
+      "errors": [],
+      "notes": "Initial harvest for UKRI Gateway to Research over 730-day window. 68 new records committed; 0 material updates. Quoted-phrase queries across clusters A, B, C, D with bridge-term filtering on cluster B and hard negatives for IP/real-estate/soil-science false positives."
+    }
+  },
+  "total_new": 68,
+  "total_updated": 0,
+  "runtime_seconds": 617,
+  "notes": "Monday slot — UKRI GtR. ESRC/AHRC prioritised, GCRF/NERC/SPF retained when thematic match strong. Records below 0.40 score dropped; 0.40–0.55 flagged needs_review for Sunday consolidation."
+}
