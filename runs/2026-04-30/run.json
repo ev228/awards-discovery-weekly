@@ -1,0 +1,49 @@
+{
+  "date": "2026-04-30",
+  "day_of_week": "thursday",
+  "sources_processed": ["british_academy", "leverhulme"],
+  "stats_per_source": {
+    "british_academy": {
+      "raw": null,
+      "relevant": 2,
+      "new": 2,
+      "updated": 0,
+      "errors": [
+        {
+          "endpoint": "https://www.thebritishacademy.ac.uk/funding/",
+          "status": 403,
+          "reason": "Cloudflare bot challenge (cf-mitigated: challenge) blocks direct curl, requests, and WebFetch. Sitemap, robots, scheme listings, news pages, and project pages all return JS-challenge HTML."
+        },
+        {
+          "endpoint": "https://www.thebritishacademy.ac.uk/funding/schemes/ba-leverhulme-small-research-grants/past-awards/british-academyleverhulme-small-research-grants-awards-2025/",
+          "status": 403,
+          "reason": "Same CF challenge. WebSearch surfaced only general scheme stats (212 awards / £1.9M / 18% success) and 2 candidate project descriptions (Nigerian climate-pastoralist and de-facto land rights TDA), but PI names not surfaced — candidates dropped to avoid fabricated identities."
+        }
+      ],
+      "notes": "partial — BA URLs are CF-protected; harvest restricted to records cross-referenced via institutional press releases (Birmingham, Manchester, Sheffield, Nottingham, LSE) and dedicated project pages. Two BA records committed: Knowledge Frontiers 2024 (Otchere-Darko — Ghana energy/land tenure) and BA/Wolfson Fellowship (Cowan — Digital Enclosures India)."
+    },
+    "leverhulme": {
+      "raw": null,
+      "relevant": 6,
+      "new": 6,
+      "updated": 0,
+      "errors": [
+        {
+          "endpoint": "https://www.leverhulme.ac.uk/funded-projects",
+          "status": 403,
+          "reason": "Cloudflare JS challenge with managed mode (cType: managed). robots.txt itself returns the challenge page — no plain-HTTP path through."
+        },
+        {
+          "endpoint": "https://www.leverhulme.ac.uk/listings",
+          "status": 403,
+          "reason": "Same CF challenge. WebFetch returns 403 across the listings index and individual scheme listings."
+        }
+      ],
+      "notes": "partial — Leverhulme URLs are CF-protected. Harvest reconstructed via WebSearch + WebFetch on host institution press releases. Six Leverhulme records committed: 2 Philip Leverhulme Prizes (Cowan, Paprocki) and 4 Early Career Fellowships (Gartzou-Katsouyanni, Rozena, Sender, Ouma)."
+    }
+  },
+  "total_new": 8,
+  "total_updated": 0,
+  "runtime_seconds": 1380,
+  "notes": "Thursday cycle (BA + Leverhulme). Both funder websites sit behind Cloudflare bot-challenge mode; direct curl, requests, and WebFetch all return 403 challenge HTML. Recovered the harvest by triangulating WebSearch results with WebFetch calls against host-institution press releases (university news pages on nottingham.ac.uk, lse.ac.uk, manchester.ac.uk, sheffield.ac.uk, birmingham.ac.uk) and the PI's personal academic pages. Bias: this method oversamples awards that universities chose to publicise, missing low-profile Small Research Grants. One record (Rozena — housing security of tenure) is borderline against the perfile exclusion of urban housing markets and is committed with relevance_score 0.5 and needs_review:true for Sunday consolidation. No false positives on intellectual-property, soil-science, or pure real-estate-finance topics. Recommend keeping a follow-up TODO for the Sunday consolidation pass to attempt a full enumeration of BA Small Research Grants 2024-25 and 2025 once a JS-capable harvesting path is configured (headless browser via a future tool, or CF-friendly aggregator)."
+}
