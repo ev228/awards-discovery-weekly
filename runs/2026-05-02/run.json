@@ -1,0 +1,48 @@
+{
+  "date": "2026-05-02",
+  "day_of_week": "saturday",
+  "sources_processed": [
+    "idrc",
+    "anid",
+    "capes_cnpq"
+  ],
+  "stats_per_source": {
+    "idrc": {
+      "raw": 42,
+      "relevant": 13,
+      "new": 13,
+      "updated": 0,
+      "errors": [],
+      "notes": "Harvested via sitemap.xml -> /en/what-we-do/projects-we-support/project/* slugs. Pre-filtered by 42 cluster-A/B slug patterns out of 2004 total project URLs. Recency cutoff: status=Active OR end_date >= 2024-01-01."
+    },
+    "anid": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "https://www.anid.cl/concursos/resultados/ -> 404 (path moved)",
+        "https://www.anid.cl/repositorio/ -> 200 but JS-rendered, no SSR content",
+        "https://anid.cl/wp-json/wp/v2/* -> 401 (auth required)",
+        "https://datos.gob.cl CKAN -> 503 (service unavailable)"
+      ],
+      "notes": "partial: ANID's awarded-project listings are gated behind a JET Engine JS grid; resoluciones are PDFs per concurso; no structured public access available in this run."
+    },
+    "capes_cnpq": {
+      "raw": 1567,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "buscatextual.cnpq.br -> 503",
+        "efomento.cnpq.br -> 503",
+        "memoria.cnpq.br -> 403"
+      ],
+      "notes": "partial: CAPES open-data CKAN (dadosabertos.capes.gov.br) returns the SCBA international cooperation dataset (1567 grants 2024-2025), but rows are researcher-level auxilios without project title/abstract \u2014 insufficient for cluster A/B keyword filtering. CNPq endpoints throttling/blocked. No records committed."
+    }
+  },
+  "total_new": 13,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Saturday LATAM run. IDRC yielded 13 new records; ANID and CAPES/CNPq blocked at the metadata level (no structured project-title access)."
+}
