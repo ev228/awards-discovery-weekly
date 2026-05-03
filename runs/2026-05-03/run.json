@@ -1,0 +1,28 @@
+{
+  "date": "2026-05-03",
+  "day_of_week": "sunday",
+  "mode": "consolidation",
+  "sources_processed": [],
+  "stats_per_source": {},
+  "consolidation": {
+    "needs_review_resolved": 6,
+    "kept_with_updated_metadata": 5,
+    "removed_as_false_positive": 1,
+    "removed_award_ids": ["cordis:101069529"],
+    "updated_award_ids": [
+      "cordis:101039648",
+      "cordis:101069653",
+      "cordis:101149684",
+      "cordis:101222882",
+      "cordis:101265415"
+    ],
+    "by_cluster_rebuilt": true,
+    "criteria_adjusted": false,
+    "relevance_score_recomputed_globally": false
+  },
+  "total_new": 0,
+  "total_updated": 5,
+  "total_removed": 1,
+  "runtime_seconds": 12,
+  "notes": "Sunday consolidation pass for ISO week 2026-W18. Resolved all six needs_review records left from the 2026-04-21 CORDIS seed run. SSH CENTRE (cordis:101069529) was an EU coordination & support action and was removed as a structural false positive; the other five were rescored in the 0.50-0.70 band with refined thematic_tags and needs_review:false. Rebuilt normalized/by_cluster/*.jsonl from the corrected corpus. Wrote runs/2026-W18/weekly_summary.md."
+}
