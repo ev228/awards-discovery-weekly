@@ -1,0 +1,51 @@
+{
+  "date": "2026-05-06",
+  "day_of_week": "wednesday",
+  "sources_processed": [
+    "nsf"
+  ],
+  "stats_per_source": {
+    "nsf": {
+      "raw": 1364,
+      "unique_raw": 798,
+      "candidates": 33,
+      "relevant": 13,
+      "new": 13,
+      "updated": 0,
+      "errors": [],
+      "per_query_counts": {
+        "\"land tenure\"": 0,
+        "\"land rights\"": 3,
+        "\"land governance\"": 1,
+        "\"land titling\"": 0,
+        "\"agrarian reform\"": 0,
+        "\"land reform\"": 2,
+        "\"indigenous land\"": 1,
+        "\"common property\"": 0,
+        "\"communal land\"": 0,
+        "\"property rights\" rural": 250,
+        "\"tenure security\"": 0,
+        "\"climate adaptation\" tenure": 101,
+        "\"climate adaptation\" \"land\"": 0,
+        "\"just transition\" rural": 250,
+        "\"climate displacement\"": 0,
+        "\"climate migration\" land": 250,
+        "\"legal geography\"": 0,
+        "\"legal consciousness\"": 0,
+        "\"legal pluralism\" land": 250,
+        "\"property theory\"": 0,
+        "\"agrarian change\"": 0,
+        "\"food sovereignty\"": 6,
+        "\"peasant\"": 0,
+        "\"extractive industries\" community": 250
+      },
+      "fetch_runtime_seconds": 78.2,
+      "window": "24 months (initial NSF run)",
+      "notes": "First NSF discovery pass for the corpus."
+    }
+  },
+  "total_new": 13,
+  "total_updated": 0,
+  "runtime_seconds": 78.2,
+  "notes": "NSF Award Search via api.nsf.gov v1. Tightened cluster_b co-occurrence filter to require an explicit socio-territorial token within ~200 chars of a climate token. Cluster D matches require co-occurrence with A/B/C or with an explicit juridical-territorial phrase; otherwise dropped."
+}
