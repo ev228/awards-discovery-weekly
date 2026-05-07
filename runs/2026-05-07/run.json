@@ -1,0 +1,32 @@
+{
+  "date": "2026-05-07",
+  "day_of_week": "thursday",
+  "sources_processed": [
+    "british_academy",
+    "leverhulme"
+  ],
+  "stats_per_source": {
+    "british_academy": {
+      "raw": 268,
+      "relevant": 10,
+      "new": 10,
+      "updated": 0,
+      "errors": [],
+      "notes": "Harvested British Academy/Leverhulme Small Research Grants 2025 (212 awards announced), Mid-Career Fellowships 2026 cohort (30 awards), Newton International Fellowships 2022 (26 awards). Filtered to projects with explicit fit to property/land/socio-legal clusters."
+    },
+    "leverhulme": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "HTTP 403 on https://www.leverhulme.ac.uk/funded-projects and root domain — site appears to block automated requests from this network. No records harvested. Retry next Thursday or via WebFetch from a different network egress."
+      ],
+      "notes": "Source unreachable for this run."
+    }
+  },
+  "total_new": 10,
+  "total_updated": 0,
+  "runtime_seconds": 0,
+  "notes": "Second corpus run. British Academy harvested via web scraping (HTML structure of past-awards pages). Leverhulme blocked at network level. Some included records (Newton 2022) predate the 7-day window — they are pre-existing announcements added to bootstrap the BA portion of the corpus, which previously contained only CORDIS records."
+}
