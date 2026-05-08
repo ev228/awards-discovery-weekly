@@ -1,0 +1,35 @@
+{
+  "date": "2026-05-08",
+  "day_of_week": "friday",
+  "sources_processed": ["nuffield", "ford", "osf"],
+  "stats_per_source": {
+    "nuffield": {
+      "raw": 48,
+      "relevant": 2,
+      "new": 2,
+      "updated": 0,
+      "errors": [],
+      "notes": "Searched WordPress project archive across keyword set + recent listings (3 pages). Most Nuffield grants are UK-domestic education/welfare; only the 'Rural Assets' devolved-nations study and a borderline social-housing-tenancies project matched the property/land filter."
+    },
+    "ford": {
+      "raw": 15,
+      "relevant": 15,
+      "new": 15,
+      "updated": 0,
+      "errors": [],
+      "notes": "Ford keyword-search yields exactly the kind of grantees we want: agrarian-reform, indigenous-land, mining-affected-communities, food-sovereignty, just-transition organizations. WP REST API is auth-locked; relied on public ?s= search across 35 keywords and parsed grant detail pages for amounts/dates."
+    },
+    "osf": {
+      "raw": 800,
+      "relevant": 8,
+      "new": 8,
+      "updated": 0,
+      "errors": ["filter_location=latin-america-and-the-caribbean blocked by Cloudflare challenge when combined with filter_year"],
+      "notes": "Database is text-only (no per-grant page); scraped 80 pages of LatAm-regional 2024 grants (filter_region=7). Filtering by grantee/description keywords; descriptions are usually one-liners ('to provide general support'), so signal is thin and many real LatAm matches may have been missed. Year filter caps at 2024 — OSF database appears stale."
+    }
+  },
+  "total_new": 25,
+  "total_updated": 0,
+  "runtime_seconds": 1096,
+  "notes": "Friday slot (Nuffield + Ford + OSF). Initial corrida-2 (catch-up) scope rather than 7-day window because the corpus has only had one prior run (2026-04-21)."
+}
