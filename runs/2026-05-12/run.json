@@ -1,0 +1,24 @@
+{
+  "date": "2026-05-12",
+  "day_of_week": "tuesday",
+  "sources_processed": [
+    "cordis"
+  ],
+  "stats_per_source": {
+    "cordis": {
+      "raw": 906,
+      "relevant": 68,
+      "new": 52,
+      "updated": 0,
+      "queries_executed": 40,
+      "rejected": 943,
+      "errors": [
+        "\"property theory\" socio-legal: RuntimeError: CORDIS unreachable for '\"property theory\" socio-legal'"
+      ]
+    }
+  },
+  "total_new": 52,
+  "total_updated": 0,
+  "runtime_seconds": 126,
+  "notes": "Tuesday CORDIS run; phrase-anchored cluster matching with hard biotech/IP/materials disqualifiers."
+}
