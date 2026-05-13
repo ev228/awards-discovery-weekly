@@ -1,0 +1,21 @@
+{
+  "date": "2026-05-13",
+  "day_of_week": "wednesday",
+  "sources_processed": [
+    "nsf"
+  ],
+  "stats_per_source": {
+    "nsf": {
+      "raw": 434,
+      "relevant": 6,
+      "new": 6,
+      "updated": 0,
+      "errors": [],
+      "notes": "Initial NSF backfill window 2024-05-13 to 2026-05-13 (24 months). 25 keyword queries across clusters A, B, C, D. 428 candidates filtered out: 384 no cluster pattern match, 24 biophysical/agronomic w/o sociolegal dimension, 16 IP-only, 3 cluster D only / low score, 1 urban housing finance."
+    }
+  },
+  "total_new": 6,
+  "total_updated": 0,
+  "runtime_seconds": 29,
+  "notes": "First Wednesday NSF run. Subsequent runs will use 7-day window. Researcher-profile scorer applied; Mexico/New Mexico geo false-positive guarded."
+}
