@@ -1,0 +1,32 @@
+{
+  "date": "2026-05-14",
+  "day_of_week": "thursday",
+  "sources_processed": [
+    "british_academy",
+    "leverhulme"
+  ],
+  "stats_per_source": {
+    "british_academy": {
+      "raw": 103,
+      "relevant": 2,
+      "new": 2,
+      "updated": 0,
+      "errors": [],
+      "notes": "detail-fetched 45 of 103 candidates after title prefilter"
+    },
+    "leverhulme": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "origin returns Cloudflare JS challenge (HTTP 403); curl/requests cannot solve interactive challenge \u2014 needs headless browser"
+      ],
+      "notes": "fully blocked by Cloudflare anti-bot JS challenge"
+    }
+  },
+  "total_new": 2,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "British Academy reachable via /api/v2/filter/projects/ JSON list; Leverhulme requires headless browser."
+}
