@@ -1,0 +1,11 @@
+{
+  "date": "2026-05-17",
+  "day_of_week": "sunday",
+  "mode": "consolidation",
+  "sources_processed": [],
+  "stats_per_source": {},
+  "total_new": 0,
+  "total_updated": 6,
+  "runtime_seconds": null,
+  "notes": "Sunday consolidation. Resolved 6 needs_review records (2 kept >=0.5, 4 reduced below threshold and retained for audit). Regenerated normalized/by_cluster/*.jsonl from corpus.jsonl at relevance_score>=0.5. Logged all field changes to updates/2026-05-17.jsonl. Generated runs/2026-20/weekly_summary.md. corpus.jsonl validated as JSONL (32 lines, 0 needs_review remaining). Corpus is still mono-source (CORDIS only)."
+}
