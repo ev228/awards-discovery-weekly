@@ -1,0 +1,21 @@
+{
+  "date": "2026-05-20",
+  "day_of_week": "wednesday",
+  "sources_processed": [
+    "nsf"
+  ],
+  "stats_per_source": {
+    "nsf": {
+      "raw": 862,
+      "relevant": 4,
+      "new": 4,
+      "updated": 0,
+      "errors": [],
+      "notes": "First NSF harvest; 24-month window (2024-05-20 to 2026-05-20). 26 keywords across clusters A/B/C/D, up to 75 results per keyword. High NSF API fuzzy-match noise filtered by textual cluster matchers."
+    }
+  },
+  "total_new": 4,
+  "total_updated": 0,
+  "runtime_seconds": 74,
+  "notes": "Two inheritance-rights records flagged needs_review (country of study not in abstract). Headwaters-of-the-Americas (nsf:2505480) re-scored to 0.6 needs_review since training/water focus is core; property/tenure dimension is implicit."
+}
