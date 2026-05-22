@@ -44,6 +44,31 @@ by the routine: `award_id`, `source`, `funder`, `scheme`,
 `relevance_score`, `relevance_justification`, `needs_review`, `url`,
 `retrieved_at`, `corpus_version`. Unknown values are `null` (never omitted).
 
+### Normalization conventions (canonical)
+
+- `pi.country` and `co_investigators[].country` — **ISO 3166-1 alpha-2**
+  (e.g. `GB`, `BR`, `CO`, `ZA`). UK subnational regions (`Scotland`, `London`,
+  `South East`, ...) collapse to `GB`. Region labels (`Latin America`,
+  `Africa`, `Global South`, `Worldwide`) are not valid here — set to `null`
+  and reflect that information in `geographic_scope` instead.
+- `geographic_scope` — array of canonical English country names plus
+  regional aggregates. Allowed aggregates: `Latin America`, `South America`,
+  `Caribbean`, `Africa`, `Sub-Saharan Africa`, `Asia`, `South Asia`,
+  `Amazon`, `Andes`, `Global South`, `Worldwide`, `Arctic`. UK subnationals
+  (`Scotland`, `England`, `Wales`, `Northern Ireland`) are allowed but the
+  array must also contain `United Kingdom`.
+- `thematic_tags` — exactly the cluster identifiers listed below. Do not
+  invent new clusters; map borderline cases to the closest existing tag and
+  set `needs_review: true` if uncertain.
+
+### Thematic clusters (closed set)
+
+`cluster_a_property`, `cluster_a_land_tenure`, `cluster_a_land_governance`,
+`cluster_b_climate_land`, `cluster_b_just_transition`,
+`cluster_c_legal_geography`, `cluster_c_legal_consciousness`,
+`cluster_c_property_theory`, `cluster_d_rural_development`,
+`cluster_d_extractives`.
+
 ## Relevance filter (summary)
 
 Cluster A — property / land tenure / land governance.
