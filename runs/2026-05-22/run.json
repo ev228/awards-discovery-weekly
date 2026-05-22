@@ -1,0 +1,39 @@
+{
+  "date": "2026-05-22",
+  "day_of_week": "friday",
+  "sources_processed": [
+    "nuffield",
+    "ford",
+    "osf"
+  ],
+  "stats_per_source": {
+    "nuffield": {
+      "raw": 45,
+      "relevant": 4,
+      "new": 4,
+      "updated": 0,
+      "errors": [],
+      "notes": ""
+    },
+    "ford": {
+      "raw": 36,
+      "relevant": 29,
+      "new": 29,
+      "updated": 0,
+      "errors": [],
+      "notes": ""
+    },
+    "osf": {
+      "raw": 42,
+      "relevant": 12,
+      "new": 12,
+      "updated": 0,
+      "errors": [],
+      "notes": ""
+    }
+  },
+  "total_new": 45,
+  "total_updated": 0,
+  "runtime_seconds": 0.0,
+  "notes": "Friday discovery: Nuffield Foundation + Ford Foundation + Open Society Foundations. Initial coverage for these three sources (last run on 2026-04-21 only covered CORDIS). OSF database currently only published up to 2024; treated as initial coverage with 24-month window."
+}
