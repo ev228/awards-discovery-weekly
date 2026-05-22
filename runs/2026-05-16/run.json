@@ -1,0 +1,43 @@
+{
+  "date": "2026-05-16",
+  "day_of_week": "saturday",
+  "sources_processed": [
+    "idrc",
+    "anid",
+    "capes_cnpq"
+  ],
+  "stats_per_source": {
+    "idrc": {
+      "raw": 2258,
+      "relevant": 41,
+      "new": 41,
+      "updated": 0,
+      "errors": [],
+      "notes": "IDRC DSpace REST API (idl-bnc-idrc). Project-centric harvest grouped by idrc.project.number; precision-first refinement dropped administrative/umbrella aggregators and dedup-mixing false positives. 25 of 41 flagged needs_review (missing repository abstract or unscoped geography)."
+    },
+    "anid": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "https://www.anid.cl/concursos/resultados/ -> HTTP 404 (path moved); site search HTTP 403 (WAF block). No accessible structured endpoint this run."
+      ],
+      "notes": "source unreachable"
+    },
+    "capes_cnpq": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "cnpq.br and dadosabertos.cnpq.br -> HTTP 503 (service unavailable, 3 retries). dadosabertos.capes.gov.br reachable but exposes only theses/scholarship catalogs, not research-project awards."
+      ],
+      "notes": "CNPq down; CAPES open-data has no project-award dataset"
+    }
+  },
+  "total_new": 41,
+  "total_updated": 0,
+  "runtime_seconds": 0.0,
+  "notes": "Saturday = Latin American sources. Only IDRC yielded data. Strict Cluster A/B (+ socio-legal C paired with land) filter; noisy-source policy applied (precision over volume). Cluster distribution this run: {\"cluster_a_land_governance\": 22, \"cluster_c_property_theory\": 7, \"cluster_d_extractives\": 1, \"cluster_a_land_tenure\": 31, \"cluster_d_rural_development\": 1, \"cluster_a_property\": 1, \"cluster_b_climate_land\": 2}"
+}

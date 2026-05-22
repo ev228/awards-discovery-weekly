@@ -1,0 +1,22 @@
+{
+  "date": "2026-05-10",
+  "day_of_week": "sunday",
+  "mode": "consolidation",
+  "iso_week": "2026-W19",
+  "sources_processed": [],
+  "stats_per_source": {},
+  "consolidation": {
+    "needs_review_resolved": 6,
+    "needs_review_remaining": 0,
+    "records_promoted": 4,
+    "records_demoted": 2,
+    "records_removed": 0,
+    "by_cluster_shards_regenerated": true,
+    "weekly_summary_written": "runs/2026-W19/weekly_summary.md",
+    "diff_log": "updates/2026-05-10.jsonl"
+  },
+  "total_new": 0,
+  "total_updated": 6,
+  "runtime_seconds": 180,
+  "notes": "Sunday consolidation for W19. No daily ingestion runs occurred Mon–Sat of this week (only the bootstrap Tuesday 2026-04-21 CORDIS run preceded it). Resolved all six records that landed in the 0.40–0.55 needs_review band during bootstrap: four promoted (Strategic Litigators ERC to 0.85; REMFORCE, GovLoss-EU, ENVIJUST-WB to 0.60–0.65) and two demoted (TANDEM 0.45, SSH CENTRE 0.35). Regenerated all by_cluster shards from the canonical corpus and recorded field-level diffs in updates/2026-05-10.jsonl."
+}

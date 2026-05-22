@@ -1,0 +1,24 @@
+{
+  "date": "2026-05-18",
+  "day_of_week": "monday",
+  "sources_processed": [
+    "ukri_gtr"
+  ],
+  "stats_per_source": {
+    "ukri_gtr": {
+      "raw": 3305,
+      "relevant": 529,
+      "in_window_730d": 70,
+      "enriched": 70,
+      "new": 70,
+      "updated": 0,
+      "api_calls": 443,
+      "errors": [],
+      "notes": "initial UKRI run: 730-day project-start window applied (529 thematic candidates -> 70 within window); partial=false; publications endpoint not folded (no schema field)"
+    }
+  },
+  "total_new": 70,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Monday/UKRI Gateway to Research. First UKRI pass for this corpus (prior corpus was CORDIS-only). Funder filter: ESRC/AHRC primary, NERC/ISPF/UKRI accepted when relevance>=0.7 or LatAm geography."
+}

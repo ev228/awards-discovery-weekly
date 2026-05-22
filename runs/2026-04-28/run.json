@@ -1,0 +1,21 @@
+{
+  "date": "2026-04-28",
+  "day_of_week": "tuesday",
+  "sources_processed": [
+    "cordis"
+  ],
+  "stats_per_source": {
+    "cordis": {
+      "raw": 218,
+      "raw_unique": 158,
+      "relevant": 24,
+      "new": 24,
+      "updated": 0,
+      "errors": []
+    }
+  },
+  "total_new": 24,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Tuesday corpus pass: CORDIS keyword search across 24 phrases covering clusters A/B/C/D. Second-pass manual curation dropped 8 false positives (biodiversity, soil science, food waste, wildfire tech, animal production, gastronomic tourism, medieval archaeology, generic rural innovation) and capped 6 borderline records as needs_review. PI/co-investigator data not extracted (CORDIS search response lacks org metadata; project pages return HTML). Bulk dataset path not used this run; relied on /search?format=json. Initial-window strategy: keyword harvest without explicit date filter — duplicates against existing corpus deduped via award_id."
+}

@@ -1,0 +1,50 @@
+{
+  "date": "2026-04-23",
+  "day_of_week": "thursday",
+  "sources_processed": [
+    "british_academy",
+    "leverhulme"
+  ],
+  "stats_per_source": {
+    "british_academy": {
+      "raw": 559,
+      "relevant": 21,
+      "new": 21,
+      "updated": 0,
+      "errors": [],
+      "sub_schemes_raw": {
+        "srg_2025": 209,
+        "srg_2024_25": 225,
+        "mcf_2025": 30,
+        "mcf_2024": 31,
+        "kf_2026": 11,
+        "kf_2025": 8,
+        "ww_2024": 45
+      },
+      "sub_schemes_relevant": {
+        "srg_2025": 2,
+        "srg_2024_25": 3,
+        "mcf_2025": 1,
+        "mcf_2024": 2,
+        "kf_2026": 3,
+        "kf_2025": 8,
+        "ww_2024": 2
+      },
+      "notes": "Covered BA/Leverhulme Small Research Grants 2025 and 2024-25, Mid-Career Fellowships 2025 and 2024, Knowledge Frontiers 2026 and 2025, International Writing Workshops 2024. Global Professorships past-awards page returned 404; no year-indexed outcomes directory was found for that scheme."
+    },
+    "leverhulme": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "Cloudflare bot protection (HTTP 403/503 + JS challenge) blocked direct scraping of https://www.leverhulme.ac.uk/funded-projects and all subpaths including /sitemap.xml and /rss.xml; WebFetch also returned 503. Source skipped for this run."
+      ],
+      "notes": "partial: fetch blocked end-to-end. Some Leverhulme-funded projects captured indirectly via BA/Leverhulme co-funded Small Research Grants stream."
+    }
+  },
+  "total_new": 21,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Thursday slot: British Academy + Leverhulme. Leverhulme blocked by Cloudflare. BA coverage yielded 21 in-scope awards across Small Research Grants, Mid-Career Fellowships, Knowledge Frontiers, and International Writing Workshops."
+}

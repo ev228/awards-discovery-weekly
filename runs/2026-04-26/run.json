@@ -1,0 +1,27 @@
+{
+  "date": "2026-04-26",
+  "day_of_week": "sunday",
+  "mode": "consolidation",
+  "sources_processed": [],
+  "stats_per_source": {},
+  "consolidation": {
+    "needs_review_in": 6,
+    "needs_review_out": 0,
+    "resolved_keep": 1,
+    "resolved_drop": 5,
+    "tag_backfills": 2,
+    "score_recalibrations": 1,
+    "audit_log": "updates/2026-04-26.jsonl"
+  },
+  "corpus_state": {
+    "before": 32,
+    "after": 27,
+    "delta": -5
+  },
+  "total_new": 0,
+  "total_updated": 3,
+  "total_dropped": 5,
+  "weekly_summary": "runs/2026-W17/weekly_summary.md",
+  "runtime_seconds": 180,
+  "notes": "First Sunday consolidation. Resolved all six needs_review entries from the 2026-04-21 CORDIS bootstrap (1 kept and upgraded, 5 dropped as false positives). Backfilled thematic_tags on two non-review records that had been written with empty tag arrays (pipeline bug noted in weekly summary). Recalibrated cordis:101281742 from a 1.0 to 0.7 to respect the rubric's geography-anchored ceiling. Corpus now contains 27 records, 0 needing review, 0 with empty tags. False-positive boundary rate was 5/6 (~83%); tightening rule for the next CORDIS run is documented in the weekly summary."
+}

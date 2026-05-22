@@ -1,0 +1,39 @@
+{
+  "date": "2026-05-15",
+  "day_of_week": "friday",
+  "sources_processed": [
+    "nuffield",
+    "ford",
+    "osf"
+  ],
+  "stats_per_source": {
+    "nuffield": {
+      "raw": 45,
+      "relevant": 1,
+      "new": 1,
+      "updated": 0,
+      "errors": [],
+      "notes": "Searched project DB across land/tenure/property/rural/climate/housing terms; most matches were housing-welfare or family-finance law (excluded by profile)."
+    },
+    "ford": {
+      "raw": 57,
+      "relevant": 29,
+      "new": 29,
+      "updated": 0,
+      "errors": [],
+      "notes": "Custom /grant-api endpoint; search param matches narrowly so harvested via multiple cluster terms. Many entries are advocacy/general-support to land-rights orgs (flagged needs_review)."
+    },
+    "osf": {
+      "raw": 88,
+      "relevant": 8,
+      "new": 8,
+      "updated": 0,
+      "errors": [],
+      "notes": "403 returned when combining filter_keyword with filter_location; harvested keyword-only and filtered Latin America/Global South client-side. Past-grants DB lags (no 2025-2026 records)."
+    }
+  },
+  "total_new": 38,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Initial Friday sweep (first time Friday sources processed). 0 duplicates skipped. 18 new records flagged needs_review (thin advocacy abstracts / borderline just-transition without explicit land-tenure component)."
+}

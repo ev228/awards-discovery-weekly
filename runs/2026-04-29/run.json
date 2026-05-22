@@ -1,0 +1,21 @@
+{
+  "date": "2026-04-29",
+  "day_of_week": "wednesday",
+  "sources_processed": [
+    "nsf"
+  ],
+  "stats_per_source": {
+    "nsf": {
+      "raw": 570,
+      "relevant": 9,
+      "new": 9,
+      "updated": 0,
+      "errors": [],
+      "notes": "Initial NSF run; window: 730 days; 25 keyword queries across clusters A-D; 7 false positives manually dropped after abstract review."
+    }
+  },
+  "total_new": 9,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Wednesday source (NSF Award Search). First-time NSF coverage so the 24-month initial window was applied."
+}

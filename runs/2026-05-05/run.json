@@ -1,0 +1,21 @@
+{
+  "date": "2026-05-05",
+  "day_of_week": "tuesday",
+  "sources_processed": [
+    "cordis"
+  ],
+  "stats_per_source": {
+    "cordis": {
+      "raw": 67,
+      "relevant": 2,
+      "new": 2,
+      "updated": 0,
+      "errors": [],
+      "notes": "Window covers 2026-04-21..2026-05-05 (gap since previous Tuesday run). 23 cluster queries against CORDIS public JSON search, sorted by contentUpdateDate desc, num=30 per query. After dedup: 67 unique projects updated in window; tightened heuristics excluded prehistoric archaeology, eco-restoration/rewilding, intellectual property, gastronomic tourism, and farming/rural projects without explicit jurid-territorial components. 2 records retained: one MSCA on legal geography of international law in climate adjudication (cluster B+C, 0.7), one ERC Starting Grant on postcolonial citizenship invoking legal consciousness studies (cluster C, 0.6, needs_review for Sunday triage)."
+    }
+  },
+  "total_new": 2,
+  "total_updated": 0,
+  "runtime_seconds": 77.7,
+  "notes": "Tightened the cluster-A 'private property' regex (now requires property law/regime/rights/theory or land-grab/dispossession context) and added hard-negatives for Neolithic/prehistoric, rewilding, and culinary tourism contexts after observing false positives in the first pass. Lower yield than the initial sweep (32 records) is expected: a 14-day delta against a corpus already enriched by a 730-day backfill."
+}

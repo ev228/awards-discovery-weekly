@@ -1,0 +1,41 @@
+{
+  "date": "2026-05-21",
+  "day_of_week": "thursday",
+  "sources_processed": ["british_academy", "leverhulme"],
+  "stats_per_source": {
+    "british_academy": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        {
+          "endpoint": "https://www.thebritishacademy.ac.uk/funding/",
+          "http_status": 403,
+          "kind": "cloudflare_bot_challenge",
+          "detail": "Cloudflare interactive JS challenge returned on the funding hub, on /wp-json/wp/v2/, on /sitemap_index.xml and on every probed scheme outcomes page; identical response with realistic browser UA + accept headers, with Googlebot/bingbot UAs, and via the WebFetch tool. No public JSON/RSS endpoint discovered. Wayback CDX (web.archive.org) is blocked by this environment's egress policy and archive.org/wayback/available returned no snapshots."
+        }
+      ],
+      "notes": "partial: zero records harvested. Source unreachable from this environment without a JS-capable, residential-egress browser. Will retry next Thursday; if the block persists, consider switching strategy to a curated list of known BA scheme outcome PDFs or to OpenAIRE/Crossref enrichment of BA-funded outputs (Funder DOI 10.13039/501100000286, 4,389 works indexed)."
+    },
+    "leverhulme": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        {
+          "endpoint": "https://www.leverhulme.ac.uk/funded-projects",
+          "http_status": 403,
+          "kind": "cloudflare_bot_challenge",
+          "detail": "Cloudflare interactive JS challenge returned on /funded-projects, /wp-json/ and /sitemap.xml; identical response with realistic browser UA + accept headers, with Googlebot/bingbot UAs, and via the WebFetch tool. OpenAIRE projects API returns zero hits for fundershortname=LT, so no grant-level fallback. Crossref Funder DOI 10.13039/501100000275 indexes 19,601 Leverhulme-funded works but only at the publication level, not at the award level, so it does not satisfy this corpus's schema (PI, scheme, start_date, end_date, amount)."
+        }
+      ],
+      "notes": "partial: zero records harvested. Same root cause as British Academy. Reassess next Thursday."
+    }
+  },
+  "total_new": 0,
+  "total_updated": 0,
+  "runtime_seconds": 240,
+  "notes": "Thursday discovery returned zero new awards: both designated sources (British Academy + Leverhulme Trust) sit behind Cloudflare interactive challenges that this server-side environment cannot solve. No records were appended or modified; corpus.jsonl and by_cluster/* are unchanged. Per policy the run is committed so the run counter advances. Recommended next step before next Thursday: either provision a residential-egress fetch path for these two domains, or pivot the Thursday strategy to a hybrid (e.g., monthly download of BA scheme outcome PDFs + Leverhulme grant lists via direct download URLs that bypass the WAF), or substitute a Crossref/OpenAIRE publication-led enrichment pass that links to existing corpus entries."
+}

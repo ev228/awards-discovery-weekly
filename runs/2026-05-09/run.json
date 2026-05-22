@@ -1,0 +1,48 @@
+{
+  "date": "2026-05-09",
+  "day_of_week": "saturday",
+  "sources_processed": [
+    "idrc",
+    "anid",
+    "capes_cnpq"
+  ],
+  "stats_per_source": {
+    "idrc": {
+      "raw": 60,
+      "relevant": 16,
+      "new": 16,
+      "updated": 0,
+      "errors": [],
+      "notes": "fetched 60 project pages via sitemap-based slug pre-filter (143 keyword hits → 59 strong-signal slugs). IDRC project search endpoint /en/search/content-type/project bot-blocked (HTTP 403); used sitemap.xml for URL discovery."
+    },
+    "anid": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "public quarterly transparency XLSX (Individualizacion_proyectos) carries no project titles or abstracts — only project IDs, PI name, instrument, region, amount",
+        "FONDECYT Regular 2026 Nomina_proyectos_Aprobados PDF has only PI name + panel + institution; no titles",
+        "WP-JSON API returns 401 (auth required)",
+        "buscador.fondecyt.cl unreachable; no public ANID search endpoint with title-level metadata"
+      ],
+      "notes": "partial — cannot apply Cluster A/B filter without title/abstract; recorded sources surveyed for future enrichment"
+    },
+    "capes_cnpq": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "CAPES dadosabertos open-data CSV (BR-CAPES-PROJETOS-COOPERACAO 2024-2025) has beneficiary/program/area but no project titles or abstracts",
+        "CNPq portal at cnpq.br/efomento.cnpq.br returns 503; Mapa de Fomento exposed only as Power BI dashboard (bi.cnpq.br) without REST endpoint",
+        "CAPES Sucupira public index reachable but requires per-PPG drill-down without aggregated awards listing"
+      ],
+      "notes": "partial — title-level metadata not exposed in public data feeds for either funder"
+    }
+  },
+  "total_new": 16,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Saturday Latin American sources sweep. IDRC project pages parsed end-to-end with full metadata (PI institution+country, partners, amount in CAD, dates, geographic scope). ANID/CAPES/CNPq partial: their public data feeds expose grantee/financial metadata but no project titles or abstracts, blocking thematic Cluster A/B filtering. No fabricated records were committed for those sources."
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-05-01",
+  "day_of_week": "friday",
+  "sources_processed": [
+    "nuffield",
+    "ford",
+    "osf"
+  ],
+  "stats_per_source": {
+    "nuffield": {
+      "raw": 12,
+      "relevant": 4,
+      "new": 4,
+      "updated": 0,
+      "errors": [],
+      "notes": "Web scrape: union over 12 keyword queries on /?s=...&post_type=project; deduplicated 52 candidate URLs into 12 most plausible Cluster A/B/C/D fits, 4 met threshold."
+    },
+    "ford": {
+      "raw": 75,
+      "relevant": 33,
+      "new": 33,
+      "updated": 0,
+      "errors": [],
+      "notes": "Subject filter (grant_subject[]=urban-and-rural-land-management) was silently ignored by /grant-api endpoint; switched to repeated keyword search across cluster terms (land, tenure, indigenous, rural, property, tierra, agrarian, climate, just transition, forest, etc.). Window: approval_date >= 2024-01-01."
+    },
+    "osf": {
+      "raw": 229,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [],
+      "notes": "OSF past grants database goes only to 2024 (10 records). All 10 are duplicate Immigration Policy Lab GeoMatch grants on refugee matching \u2014 not aligned with Cluster A/B/C/D. Effective Friday yield zero in 24-month window."
+    }
+  },
+  "total_new": 37,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "First Friday run of corpus; treated as initial-mode for Friday sources (24-month lookback). High Ford volume reflects the foundation's land-rights and indigenous-territorial portfolio; many entries are core/general support to organisations rather than research projects, kept as funder-landscape signal at scores 0.55-0.65."
+}
