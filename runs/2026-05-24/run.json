@@ -1,0 +1,73 @@
+{
+  "date": "2026-05-24",
+  "day_of_week": "sunday",
+  "mode": "consolidation",
+  "sources_processed": [],
+  "stats_per_source": {},
+  "total_new": 0,
+  "total_updated": 3,
+  "total_removed": 3,
+  "runtime_seconds": null,
+  "notes": "Sunday consolidation: resolved the 6 records flagged with needs_review:true from the 2026-04-21 initial CORDIS harvest. Kept 3 after re-reading full abstracts, dropped 3 as false positives. Rebuilt by_cluster shards from the updated corpus. Generated weekly summary for 2026-W21 with cluster distribution, false-positive patterns, and filter-tuning suggestions.",
+  "consolidation": {
+    "records_before": 32,
+    "records_after": 29,
+    "kept_after_review": [
+      "cordis:101039648",
+      "cordis:101149684",
+      "cordis:101222882"
+    ],
+    "dropped_as_false_positive": [
+      "cordis:101069529",
+      "cordis:101069653",
+      "cordis:101265415"
+    ],
+    "needs_review_remaining": 0
+  },
+  "corpus_snapshot": {
+    "by_source": {
+      "cordis": 29
+    },
+    "by_scheme_top": {
+      "ERC Starting Grant": 11,
+      "MSCA Postdoctoral Fellowships": 10,
+      "ERC Consolidator Grant": 4,
+      "ERC Advanced Grant": 2,
+      "HORIZON-CL6-2021-GOVERNANCE-01": 1,
+      "H2020-LC-CLA-2019-2": 1
+    },
+    "by_tag": {
+      "cluster_a_property": 5,
+      "cluster_a_land_tenure": 4,
+      "cluster_d_extractives": 5,
+      "cluster_a_land_governance": 2,
+      "cluster_b_climate_land": 12,
+      "cluster_d_rural_development": 5,
+      "cluster_c_property_theory": 1,
+      "cluster_c_legal_consciousness": 3,
+      "cluster_c_legal_geography": 1,
+      "cluster_b_just_transition": 3
+    },
+    "by_geo_top": {
+      "Latin America": 7,
+      "Global South": 5,
+      "coordinated in NL": 3,
+      "coordinated in DK": 2,
+      "coordinated in IE": 2,
+      "coordinated in DE": 1,
+      "coordinated in CH": 1,
+      "coordinated in IT": 1,
+      "coordinated in PL": 1,
+      "coordinated in SE": 1
+    },
+    "score_buckets": {
+      "[0.95, 1.00]": 10,
+      "[0.80, 0.95)": 4,
+      "[0.70, 0.80)": 3,
+      "[0.60, 0.70)": 9,
+      "[0.50, 0.60)": 3
+    },
+    "needs_review_remaining": 0,
+    "total": 29
+  }
+}
