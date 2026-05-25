@@ -1,0 +1,39 @@
+{
+  "date": "2026-05-25",
+  "day_of_week": "monday",
+  "sources_processed": [
+    "ukri_gtr"
+  ],
+  "stats_per_source": {
+    "ukri_gtr": {
+      "raw": 2175,
+      "unique_inspected": 1732,
+      "relevant": 270,
+      "new": 270,
+      "updated": 0,
+      "errors": [
+        "lead org http://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746328889}",
+        "lead org http://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746328889}",
+        "lead org http://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746936220}",
+        "org for PI: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746936220}",
+        "org for PI: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746936220}",
+        "lead org http://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746936220}",
+        "lead org http://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746936220}",
+        "org for PI: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746936220}",
+        "lead org http://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746936220}",
+        "lead org http://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746936220}",
+        "lead org http://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746936220}",
+        "org for PI: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746936220}",
+        "lead org http://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746936220}",
+        "org for PI: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746936220}",
+        "org for PI: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746936220}",
+        "lead org http://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC: fetch failed after 3 attempts: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC :: HTTP 404: {\"text\":\"Unable to find organisations with id: 47649064-FCD1-4D7A-A5AA-31B69B9BDFFC\",\"timestamp\":1779746936220}"
+      ],
+      "notes": "Catch-up window of 40 days used (last run was 2026-04-21). Search vocabulary: 22 queries across clusters A/B/C/D. Recurring 404s on a single orphan organisation ID — non-blocking; affected records have null pi.institution where no fallback link existed."
+    }
+  },
+  "total_new": 270,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Monday UKRI Gateway to Research discovery. Filter: created_at within last 40 days, abstract+title match on clusters A/B/C/D, score >= 0.4 (records 0.4-0.5 carry needs_review:true)."
+}
