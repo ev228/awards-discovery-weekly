@@ -1,0 +1,41 @@
+{
+  "date": "2026-05-28",
+  "day_of_week": "thursday",
+  "sources_processed": [
+    "british_academy",
+    "leverhulme"
+  ],
+  "stats_per_source": {
+    "british_academy": {
+      "raw": 797,
+      "relevant": 11,
+      "new": 11,
+      "updated": 0,
+      "errors": [],
+      "notes": "10 'past-awards' listing pages parsed across Small Research Grants (2024-25, 2025, 2025-26), Mid-Career Fellowships (2024, 2025), Postdoctoral Fellowships (2024-25), BA/Leverhulme Senior Research Fellowships (2024-25, 2025-26), APEX 2025, and Humboldt KFS 2025. APEX and Humboldt pages used a different layout and contributed 0 parsed records this run."
+    },
+    "leverhulme": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        {
+          "url": "https://www.leverhulme.ac.uk/funded-projects",
+          "error": "HTTP 403 (Cloudflare bot challenge)",
+          "attempts": 3
+        },
+        {
+          "url": "https://www.leverhulme.ac.uk/sitemap.xml",
+          "error": "HTTP 403 (Cloudflare bot challenge)",
+          "attempts": 1
+        }
+      ],
+      "notes": "Leverhulme Trust site is fully gated behind Cloudflare bot challenge in this environment; no records harvested. Note that BA/Leverhulme joint schemes (Small Research Grants, Senior Research Fellowships) ARE covered via the British Academy listings."
+    }
+  },
+  "total_new": 11,
+  "total_updated": 0,
+  "runtime_seconds": 0,
+  "notes": "First Thursday run on this corpus. Initial 24-month window for British Academy past-awards listings rather than the steady-state 7-day window. Leverhulme Trust unreachable due to Cloudflare bot challenge — BA/Leverhulme joint schemes (Small Research Grants, Senior Research Fellowships) still captured via the BA mirror. Relevance filter tightened during this run to drop matches anchored solely on socio-legal vocabulary without a territorial context."
+}
