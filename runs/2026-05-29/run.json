@@ -1,0 +1,38 @@
+{
+  "date": "2026-05-29",
+  "day_of_week": "friday",
+  "sources_processed": [
+    "nuffield",
+    "ford",
+    "osf"
+  ],
+  "stats_per_source": {
+    "nuffield": {
+      "raw": 32,
+      "relevant": 3,
+      "new": 3,
+      "updated": 0,
+      "errors": []
+    },
+    "ford": {
+      "raw": 1976,
+      "relevant": 49,
+      "new": 49,
+      "updated": 0,
+      "errors": []
+    },
+    "osf": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "OSF grants-database listing does not expose grant descriptions; only grantee/year/amount visible in HTML. Cannot apply thematic-cluster filter or fill required `abstract` field. Source skipped for this run pending discovery of a richer data feed."
+      ]
+    }
+  },
+  "total_new": 52,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Friday cycle (Nuffield + Ford + OSF). Nuffield raw count is the union of focused keyword searches on land/property/tenure/rural/just-transition (full corpus is much larger; only relevant queries explored). Ford filtered from last-year window (after=2025-05-29 before=2026-05-29) by program=Natural Resources and Climate Justice, subject=Urban and rural land management, OR descriptor terms across Cluster A/B/C/D; kept candidates with relevance_score >= 0.6. OSF skipped due to missing abstract data."
+}
