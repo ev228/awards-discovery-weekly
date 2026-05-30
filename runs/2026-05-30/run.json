@@ -1,0 +1,55 @@
+{
+  "date": "2026-05-30",
+  "day_of_week": "saturday",
+  "sources_processed": [
+    "idrc",
+    "anid",
+    "capes_cnpq"
+  ],
+  "stats_per_source": {
+    "idrc": {
+      "raw": 413,
+      "relevant": 5,
+      "new": 5,
+      "updated": 0,
+      "errors": [
+        "project 110865: RuntimeError: GET https://idrc-crdi.ca/en/project/110865 failed after 3: HTTP 404",
+        "project 110719: RuntimeError: GET https://idrc-crdi.ca/en/project/110719 failed after 3: HTTP 404",
+        "project 110256: RuntimeError: GET https://idrc-crdi.ca/en/project/110256 failed after 3: HTTP 404",
+        "project 110451: RuntimeError: GET https://idrc-crdi.ca/en/project/110451 failed after 3: HTTP 404",
+        "project 110375: RuntimeError: GET https://idrc-crdi.ca/en/project/110375 failed after 3: HTTP 404",
+        "project 110787: RuntimeError: GET https://idrc-crdi.ca/en/project/110787 failed after 3: HTTP 404",
+        "project 110862: RuntimeError: GET https://idrc-crdi.ca/en/project/110862 failed after 3: HTTP 404",
+        "project 110344: RuntimeError: GET https://idrc-crdi.ca/en/project/110344 failed after 3: HTTP 404",
+        "project 110406: RuntimeError: GET https://idrc-crdi.ca/en/project/110406 failed after 3: HTTP 404",
+        "project 109973: RuntimeError: GET https://idrc-crdi.ca/en/project/109973 failed after 3: HTTP 404",
+        "project 110583: RuntimeError: GET https://idrc-crdi.ca/en/project/110583 failed after 3: HTTP 404"
+      ],
+      "notes": []
+    },
+    "anid": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [],
+      "notes": [
+        "ANID publishes adjudications as PDFs linked from concurso pages with no machine-readable abstract; news-list scan yielded 0 announcement(s). No award-level structured data captured today."
+      ]
+    },
+    "capes_cnpq": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [],
+      "notes": [
+        "capes probe error: RuntimeError: GET https://dadosabertos.capes.gov.br/api/3/action/package_list failed after 3: ReadTimeout: HTTPSConnectionPool(host='d"
+      ]
+    }
+  },
+  "total_new": 5,
+  "total_updated": 0,
+  "runtime_seconds": 319.0,
+  "notes": "Saturday LatAm pass: IDRC DSpace + project pages, ANID news scan, CAPES open data probe. CAPES/CNPq and ANID lack machine-readable abstracts and yielded no structured records today."
+}
