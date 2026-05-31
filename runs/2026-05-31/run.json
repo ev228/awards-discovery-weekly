@@ -1,0 +1,16 @@
+{
+  "date": "2026-05-31",
+  "day_of_week": "sunday",
+  "mode": "consolidation",
+  "sources_processed": [],
+  "stats_per_source": {},
+  "total_new": 0,
+  "total_updated": 8,
+  "runtime_seconds": 0.01,
+  "notes": "Consolidation pass: resolved 6 needs_review records, enriched 5 records with empty thematic_tags, rebuilt by_cluster shards from corpus, generated 2026-W22 weekly summary.",
+  "consolidation": {
+    "resolved_needs_review": 6,
+    "enriched_empty_tags": 5,
+    "needs_review_remaining": 0
+  }
+}
