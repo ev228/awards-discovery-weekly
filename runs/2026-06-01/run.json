@@ -1,0 +1,21 @@
+{
+  "date": "2026-06-01",
+  "day_of_week": "monday",
+  "sources_processed": [
+    "ukri_gtr"
+  ],
+  "stats_per_source": {
+    "ukri_gtr": {
+      "raw": 690,
+      "unique_candidates": 591,
+      "relevant_scored": 80,
+      "new": 80,
+      "updated": 0,
+      "errors": []
+    }
+  },
+  "total_new": 80,
+  "total_updated": 0,
+  "runtime_seconds": 129,
+  "notes": "Inaugural UKRI Gateway to Research pass; broad keyword sweep across Cluster A/B/C/D, capped at 80 most-relevant unique candidates. Single-source day per Monday rotation."
+}
