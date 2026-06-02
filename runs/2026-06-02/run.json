@@ -1,0 +1,23 @@
+{
+  "date": "2026-06-02",
+  "day_of_week": "tuesday",
+  "sources_processed": [
+    "cordis"
+  ],
+  "stats_per_source": {
+    "cordis": {
+      "raw": 825,
+      "unique_projects_scanned": 726,
+      "relevant_after_filter": 9,
+      "skipped_outside_window": 42,
+      "new": 6,
+      "updated": 0,
+      "errors": [],
+      "notes": "queries=23, recency_days=60"
+    }
+  },
+  "total_new": 6,
+  "total_updated": 0,
+  "runtime_seconds": 85.17,
+  "notes": "CORDIS day; queries cover clusters A/B/C/D"
+}
