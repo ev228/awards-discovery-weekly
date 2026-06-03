@@ -1,0 +1,22 @@
+{
+  "date": "2026-06-03",
+  "day_of_week": "wednesday",
+  "sources_processed": [
+    "nsf"
+  ],
+  "stats_per_source": {
+    "nsf": {
+      "raw": 4374,
+      "unique_raw": 1861,
+      "relevant": 9,
+      "new": 9,
+      "updated": 0,
+      "errors": [],
+      "notes": "initial NSF crawl: 24-month window (2024-06-03..2026-06-03); phrase-based relevance filter with land-anchor requirement for cluster B/C; SBIR/STTR and IP-only matches excluded"
+    }
+  },
+  "total_new": 9,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "day gap since last run filled by 24-month NSF backfill; 25 keyword queries; 1861 unique raw awards screened"
+}
