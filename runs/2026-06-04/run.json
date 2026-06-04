@@ -1,0 +1,34 @@
+{
+  "date": "2026-06-04",
+  "day_of_week": "thursday",
+  "sources_processed": [
+    "british_academy",
+    "leverhulme"
+  ],
+  "stats_per_source": {
+    "british_academy": {
+      "raw": 24,
+      "relevant": 2,
+      "errors": [
+        "thebritishacademy.ac.uk HTTP 403 (Cloudflare managed challenge); fell back to UKRI GTR co-funded projects"
+      ],
+      "notes": "Primary website inaccessible. Coverage limited to BA awards that are co-funded with a UKRI council and therefore appear in Gateway to Research.",
+      "new": 2,
+      "updated": 0
+    },
+    "leverhulme": {
+      "raw": 18,
+      "relevant": 0,
+      "errors": [
+        "leverhulme.ac.uk HTTP 403 (Cloudflare managed challenge); fell back to UKRI GTR co-funded projects"
+      ],
+      "notes": "Primary website inaccessible. Coverage limited to Leverhulme awards that appear in Gateway to Research (mostly co-funded or research-centre records).",
+      "new": 0,
+      "updated": 0
+    }
+  },
+  "total_new": 2,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Both primary websites (thebritishacademy.ac.uk and leverhulme.ac.uk) returned HTTP 403 behind Cloudflare managed challenges; no direct scraping was possible. Fallback: queried UKRI Gateway to Research for projects whose organisations link includes the BA or Leverhulme org IDs. GTR's coverage of these two funders is partial (24 BA, 18 Leverhulme records total — mostly UKRI-led projects on which BA / Leverhulme appear as co-funder). After thematic filtering, two BA records survived; both are scored 0.40-0.45 and flagged needs_review:true for Sunday consolidation. Leverhulme's GTR subset is overwhelmingly STEM (synthetic biology, bioengineering studentships at Leverhulme research centres) — no socio-legal hits, which is expected for that funder slice. Recommendation: explore an alternative ingestion path for these two funders (e.g., headless browser, or a routine-side allow-list of the Cloudflare-protected hostnames)."
+}
