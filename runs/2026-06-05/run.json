@@ -1,0 +1,39 @@
+{
+  "date": "2026-06-05",
+  "day_of_week": "friday",
+  "sources_processed": [
+    "nuffield",
+    "ford",
+    "osf"
+  ],
+  "stats_per_source": {
+    "nuffield": {
+      "raw": 67,
+      "relevant": 4,
+      "new": 4,
+      "updated": 0,
+      "errors": [],
+      "notes": "Searched Nuffield projects database via WordPress search across cluster keywords (land, tenure, property, tenancy, rural, planning, environment, climate, justice, agrarian, indigenous). Site uses AJAX-loaded listing; relied on visible search-result snapshots."
+    },
+    "ford": {
+      "raw": 37,
+      "relevant": 7,
+      "new": 7,
+      "updated": 0,
+      "errors": [],
+      "notes": "Used Ford Foundation public Grants Database JSON endpoint at /grant-api/grants?search=<keyword>. Queried agrarian, agroecology, climate justice, extractive, indigenous, indigenous_land, land_governance, land_tenure, natural_resources, property_rights, rural_communities, tenure, tenure_security. Filtered to approval_date >= 2024-06-05."
+    },
+    "osf": {
+      "raw": 36,
+      "relevant": 2,
+      "new": 2,
+      "updated": 0,
+      "errors": [],
+      "notes": "OSF grants/past database queries (filter_keyword=) returned mostly pre-2024 records and many entries with shared boilerplate descriptions duplicated across grantees — likely a display artefact of the OSF site. Only the 2023 Ecuadorian Amazon multi-tribal land/cultural stewardship Individual Grants were committed, both flagged needs_review."
+    }
+  },
+  "total_new": 13,
+  "total_updated": 0,
+  "runtime_seconds": 1800,
+  "notes": "First Friday run for Nuffield+Ford+OSF; initial-pass window of 24 months. OSF data quality flagged — recent grants (2024-2026) not currently exposed in the public Past Grants index. Suggest reviewing OSF coverage again next Friday."
+}
