@@ -1,0 +1,46 @@
+{
+  "date": "2026-06-06",
+  "day_of_week": "saturday",
+  "sources_processed": [
+    "idrc",
+    "anid",
+    "capes_cnpq"
+  ],
+  "stats_per_source": {
+    "idrc": {
+      "raw": 1800,
+      "raw_distinct_projects": 51,
+      "relevant": 5,
+      "new": 5,
+      "updated": 0,
+      "errors": [],
+      "notes": "Harvested via DSpace REST API (https://idl-bnc-idrc.dspacedirect.org/server/api/discover) since main IDRC site /en/search returns 403 to programmatic access. Items are research outputs; grouped by idrc.project.number to synthesize one award record per distinct project. Abstracts are reconstructed from output subjects+titles, not original project descriptions — this is flagged in each abstract."
+    },
+    "anid": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "https://www.anid.cl/concursos/resultados/ -> HTTP 404 (path changed?)",
+        "https://www.anid.cl/wp-json/wp/v2/posts -> HTTP 403 (CloudFront WAF)",
+        "https://www.anid.cl/sitemap.xml -> HTTP 403 (CloudFront WAF)",
+        "https://www.conicyt.cl/fondecyt -> HTTP 503 TLS error (defunct host)"
+      ],
+      "notes": "ANID main pages return 200, but all results/calls subpaths and WP REST API are gated by CloudFront WAF; bot access denied. Manual browser navigation would be required."
+    },
+    "capes_cnpq": {
+      "raw_capes": 1567,
+      "raw_cnpq": 15,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [],
+      "notes": "CAPES dadosabertos exposes a structured CSV of post-grad cooperation projects (1567 rows in 2024 file), but the schema lacks title/abstract — only beneficiary name, institution, area of knowledge, dates, amounts. Cannot be normalized to the corpus schema's title/abstract requirements. CNPq 'Resultados publicados' page lists ~15 recent chamadas (calls), but adjudicated awards are published as PDFs of beneficiary lists without project titles/abstracts; scanned titles of all 15 active 2025-2026 chamadas — none match Cluster A/B/C (themes were women's health, productivity scholarships, biodiversity synthesis (SinBiose), racial equality system, entrepreneurship, artisanal fishing IC júnior). Marked as partial."
+    }
+  },
+  "total_new": 5,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "First Saturday run for LatAm sources. Only IDRC produced commitable records this run. Scoring tightened mid-run to require Cluster B records intersect explicitly with territorial/rural/property signals, per the perfil's 'Cluster B = clima + interfaz jurídica/territorial' rule; this dropped pure-climate-adaptation false positives. ANID and CAPES/CNPq are flagged as not extractable under current constraints; alternative ingestion strategies (e.g., manual browser export, alternative CKAN harvest with title enrichment) should be evaluated for future Saturdays."
+}
