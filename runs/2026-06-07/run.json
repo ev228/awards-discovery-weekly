@@ -1,0 +1,36 @@
+{
+  "date": "2026-06-07",
+  "day_of_week": "sunday",
+  "mode": "consolidation",
+  "sources_processed": [],
+  "stats_per_source": {},
+  "consolidation": {
+    "needs_review_before": 6,
+    "needs_review_after": 0,
+    "resolved_kept": 3,
+    "resolved_dropped": 3,
+    "recalibrated": 2,
+    "updates_logged": 8,
+    "corpus_size_before": 32,
+    "corpus_size_after": 29,
+    "resolved_kept_ids": [
+      "cordis:101039648",
+      "cordis:101149684",
+      "cordis:101222882"
+    ],
+    "resolved_dropped_ids": [
+      "cordis:101069529",
+      "cordis:101069653",
+      "cordis:101265415"
+    ],
+    "recalibrated_ids": [
+      "cordis:101161789",
+      "cordis:101281742"
+    ]
+  },
+  "total_new": 0,
+  "total_updated": 5,
+  "total_dropped": 3,
+  "runtime_seconds": 180,
+  "notes": "Sunday consolidation: resolved all six needs_review records from the 2026-04-21 initial CORDIS run (kept 3, dropped 3) and patched empty thematic_tags on two recalibrated high-fit records. Corpus shrinks 32→29 awards with zero needs_review remaining. Weekly summary written to runs/2026-W23/weekly_summary.md."
+}
