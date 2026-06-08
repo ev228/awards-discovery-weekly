@@ -1,0 +1,37 @@
+{
+  "date": "2026-06-08",
+  "day_of_week": "monday",
+  "sources_processed": [
+    "ukri_gtr"
+  ],
+  "stats_per_source": {
+    "ukri_gtr": {
+      "raw": 2200,
+      "raw_unique": 1741,
+      "candidates_after_relevance": 185,
+      "relevant": 185,
+      "new": 185,
+      "updated": 0,
+      "errors": [
+        "1 organisation 404 (47649064-FCD1-4D7A-A5AA-31B69B9BDFFC) — gracefully degraded; affected records still committed without organisation country"
+      ],
+      "notes": "Used 22 search terms across clusters A/B/C/D with funder prefilter to ESRC/AHRC/NERC/UKRI/SPF/MRC/BBSRC. Relevance filter applied before enrichment to control API budget."
+    }
+  },
+  "total_new": 185,
+  "total_updated": 0,
+  "runtime_seconds": 64,
+  "notes": "Monday rotation: UKRI Gateway to Research. Last corpus run was 2026-04-21 (Tuesday/CORDIS); no UKRI sweep has run yet so this is effectively the inaugural pass for the source.",
+  "by_cluster_appended": {
+    "cluster_a_land_tenure": 20,
+    "cluster_a_land_governance": 22,
+    "cluster_a_property": 70,
+    "cluster_b_climate_land": 78,
+    "cluster_c_property_theory": 2,
+    "cluster_b_just_transition": 3,
+    "cluster_d_extractives": 1,
+    "cluster_d_rural_development": 5,
+    "cluster_c_legal_geography": 8,
+    "cluster_c_legal_consciousness": 4
+  }
+}
