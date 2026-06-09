@@ -1,0 +1,23 @@
+{
+  "date": "2026-06-09",
+  "day_of_week": "tuesday",
+  "sources_processed": [
+    "cordis"
+  ],
+  "stats_per_source": {
+    "cordis": {
+      "raw": 1757,
+      "unique": 1465,
+      "in_window_60d": 481,
+      "relevant": 26,
+      "new": 14,
+      "updated": 4,
+      "errors": [],
+      "notes": "Bridge window of 60 days applied (last run 2026-04-21, gap ~49 days). Tightened cluster_b patterns to require explicit climate+land/tenure/rural co-occurrence within 80 chars; added social-legal anchor requirement for B/D-only candidates; expanded negative patterns for circular economy, bioeconomy, urban planning, soil microbiology, earth observation, foundation models, polymer/mineral processing."
+    }
+  },
+  "total_new": 14,
+  "total_updated": 4,
+  "runtime_seconds": 0,
+  "notes": "Tuesday CORDIS harvest. 1465 unique projects scanned; 26 cleared relevance, 14 new commits, 4 material updates (amount/partner_organisations). Major false-positive families filtered out via negative patterns (Earth observation, foundation models, enzyme/bioprocess, mineral processing). Mapuche Media Practices (Chile) and Religious Authority in Extractive Industry Struggles landed in 0.45 needs_review band for Sunday consolidation; both look like genuine Cluster A/D matches but escaped the property pattern set."
+}
