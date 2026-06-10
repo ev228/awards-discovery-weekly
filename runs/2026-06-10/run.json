@@ -1,0 +1,169 @@
+{
+  "date": "2026-06-10",
+  "day_of_week": "wednesday",
+  "sources_processed": [
+    "nsf"
+  ],
+  "stats_per_source": {
+    "nsf": {
+      "raw": 4520,
+      "unique_seen": 1787,
+      "relevant": 14,
+      "new": 14,
+      "updated": 0,
+      "queries_run": 24,
+      "per_query": [
+        {
+          "query": "A.land_tenure",
+          "keyword": "land tenure",
+          "raw": 200,
+          "candidates": 11
+        },
+        {
+          "query": "A.land_rights",
+          "keyword": "land rights",
+          "raw": 200,
+          "candidates": 11
+        },
+        {
+          "query": "A.property_rights",
+          "keyword": "property rights",
+          "raw": 200,
+          "candidates": 2
+        },
+        {
+          "query": "A.land_governance",
+          "keyword": "land governance",
+          "raw": 200,
+          "candidates": 11
+        },
+        {
+          "query": "A.land_reform",
+          "keyword": "land reform",
+          "raw": 200,
+          "candidates": 10
+        },
+        {
+          "query": "A.agrarian_reform",
+          "keyword": "agrarian reform",
+          "raw": 55,
+          "candidates": 9
+        },
+        {
+          "query": "A.land_titling",
+          "keyword": "land titling",
+          "raw": 200,
+          "candidates": 11
+        },
+        {
+          "query": "A.tenure_security",
+          "keyword": "tenure security",
+          "raw": 200,
+          "candidates": 1
+        },
+        {
+          "query": "A.communal_land",
+          "keyword": "communal land",
+          "raw": 200,
+          "candidates": 11
+        },
+        {
+          "query": "A.indigenous_land",
+          "keyword": "indigenous land rights",
+          "raw": 200,
+          "candidates": 11
+        },
+        {
+          "query": "A.common_property",
+          "keyword": "common property",
+          "raw": 200,
+          "candidates": 2
+        },
+        {
+          "query": "B.climate_land",
+          "keyword": "climate adaptation land",
+          "raw": 200,
+          "candidates": 1
+        },
+        {
+          "query": "B.just_transition",
+          "keyword": "just transition rural",
+          "raw": 200,
+          "candidates": 13
+        },
+        {
+          "query": "B.climate_displace",
+          "keyword": "climate displacement",
+          "raw": 200,
+          "candidates": 6
+        },
+        {
+          "query": "B.climate_migration",
+          "keyword": "climate migration",
+          "raw": 200,
+          "candidates": 7
+        },
+        {
+          "query": "B.environmental_gov",
+          "keyword": "environmental governance tenure",
+          "raw": 200,
+          "candidates": 4
+        },
+        {
+          "query": "C.legal_geography",
+          "keyword": "legal geography",
+          "raw": 200,
+          "candidates": 7
+        },
+        {
+          "query": "C.legal_consciousness",
+          "keyword": "legal consciousness",
+          "raw": 139,
+          "candidates": 6
+        },
+        {
+          "query": "C.legal_pluralism",
+          "keyword": "legal pluralism",
+          "raw": 126,
+          "candidates": 5
+        },
+        {
+          "query": "C.socio_legal",
+          "keyword": "socio-legal property",
+          "raw": 200,
+          "candidates": 6
+        },
+        {
+          "query": "D.agrarian_change",
+          "keyword": "agrarian change",
+          "raw": 200,
+          "candidates": 3
+        },
+        {
+          "query": "D.food_sovereignty",
+          "keyword": "food sovereignty",
+          "raw": 200,
+          "candidates": 4
+        },
+        {
+          "query": "D.peasant",
+          "keyword": "peasant studies",
+          "raw": 200,
+          "candidates": 4
+        },
+        {
+          "query": "D.extractive_comm",
+          "keyword": "extractive industries community rights",
+          "raw": 200,
+          "candidates": 2
+        }
+      ],
+      "errors": [],
+      "notes": "Initial NSF discovery run, 24-month window (2024-06-10 to 2026-06-10). 24 cluster keyword queries; post-filter applied to strip STEM/biology false positives."
+    }
+  },
+  "total_new": 14,
+  "total_updated": 0,
+  "runtime_seconds": 0.01,
+  "notes": "First NSF run since corpus initialization. Initial window used because last_run was on 2026-04-21 (Tuesday/CORDIS) and no NSF records existed."
+}
