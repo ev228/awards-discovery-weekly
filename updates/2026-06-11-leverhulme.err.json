@@ -1,0 +1,8 @@
+{
+  "source": "leverhulme",
+  "status": "blocked",
+  "url": "https://www.leverhulme.ac.uk/funded-projects",
+  "error_type": "cloudflare_interactive_challenge",
+  "detail": "All HTTP requests to www.leverhulme.ac.uk returned HTTP 403 with cf-mitigated: challenge. The endpoint requires a real browser to complete an interactive challenge before granting access, even for robots.txt, sitemap.xml and RSS feeds. cloudscraper, full browser-emulating headers (UA, Accept, Sec-Fetch-*, cookies via curl --cookie-jar), Wayback Machine and Google cache all rejected. No alternative subdomain or API was reachable from this sandbox.",
+  "remediation": "Recommend (a) a headed-browser scrape via Playwright/Puppeteer in a future run if the environment can support it, or (b) consuming Leverhulme award announcements via the funder's public newsletter / press releases through a third-party RSS aggregator if available."
+}

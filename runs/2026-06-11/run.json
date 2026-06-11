@@ -1,0 +1,37 @@
+{
+  "date": "2026-06-11",
+  "day_of_week": "thursday",
+  "sources_processed": [
+    "british_academy",
+    "leverhulme"
+  ],
+  "stats_per_source": {
+    "british_academy": {
+      "raw": 977,
+      "title_prefiltered": 343,
+      "relevant": 22,
+      "new": 22,
+      "updated": 0,
+      "errors": [],
+      "notes": "Full crawl via /api/v2/filter/projects/ paginated; 977 total project records. Title-keyword prefilter selected 343 candidates for HTML detail scrape; relevance scoring (clusters A/B/C/D + geography boost + negative-signal penalty) kept 22. PI institution and start/end_date are often absent on BA project pages, so most records carry nulls there. Amounts are publicly disclosed only sporadically by BA \u2014 most records have amount.value=null."
+    },
+    "leverhulme": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        {
+          "url": "https://www.leverhulme.ac.uk/funded-projects",
+          "code": 403,
+          "reason": "Cloudflare interactive challenge (cf-mitigated: challenge) blocks all HTTP requests without a JS-capable headless browser. Same response on robots.txt, sitemap.xml, RSS, and root."
+        }
+      ],
+      "notes": "partial: source unreachable from this sandbox; recommend a Playwright-based runner for future Thursday corridas. See updates/2026-06-11-leverhulme.err.json for diagnostic detail."
+    }
+  },
+  "total_new": 22,
+  "total_updated": 0,
+  "runtime_seconds": 2172,
+  "notes": "Thursday run. British Academy fully harvested via internal filter API (977 records); Leverhulme blocked by Cloudflare interactive challenge \u2014 no records harvested. Of 22 BA records committed, 3 fall in the 0.40-0.50 band with needs_review:true for Sunday consolidation; 19 are high-confidence matches. Cluster distribution: A property/land/tenure dominant on UK and African sites, B climate-land strong across Global South, C socio-legal stable; no false positives flagged at intake from this batch's titles."
+}
