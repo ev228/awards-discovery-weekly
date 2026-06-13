@@ -1,0 +1,49 @@
+{
+  "date": "2026-06-13",
+  "day_of_week": "saturday",
+  "sources_processed": [
+    "idrc",
+    "anid",
+    "capes_cnpq"
+  ],
+  "stats_per_source": {
+    "idrc": {
+      "raw": 65,
+      "relevant": 6,
+      "new": 6,
+      "updated": 0,
+      "errors": [],
+      "notes": "DSpace API yielded 65 unique candidate project numbers after dedup; 6 confirmed via IDRC project pages. Two candidates (110583, 110719) returned 404 on detail page despite appearing in DSpace; tracked as skipped."
+    },
+    "anid": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "search/api endpoint at anid.cl/concursos/resultados returns 404; /proyectos-de-investigacion/* listing pages return 403 without Spanish browser headers, and 200 with them but provide no machine-readable awarded-project lists.",
+        "repositorio.anid.cl is a client-side SPA on a separate API host; DSpace REST endpoint returned 404 for /server/api/* — backend not exposed.",
+        "datos.anid.cl does not resolve (DNS)."
+      ],
+      "notes": "partial — ANID does not publish awarded-project listings via machine-readable endpoints; deferred to manual review during Sunday consolidation."
+    },
+    "capes_cnpq": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "dadosabertos.cnpq.br returned 503.",
+        "efomento.cnpq.br/efomento/distribuicaoBolsas returned 503.",
+        "dgp.cnpq.br/dgp returned 503.",
+        "sucupira.capes.gov.br returned 503.",
+        "dadosabertos.capes.gov.br returned 503."
+      ],
+      "notes": "partial — all CNPq/CAPES open-data and project endpoints unreachable from this environment; retry on next Saturday rotation."
+    }
+  },
+  "total_new": 6,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Saturday LATAM rotation. IDRC DSpace API (server/api/discover/search/objects) is the only reliably accessible source today; ANID and CAPES/CNPq endpoints either gate behind SPAs or returned 503. IDRC project pages parsed via field__label / Lead institution(s) h2 / .field--type-text-long. Funding always CAD on IDRC. Two records flagged needs_review for borderline relevance (110038 Latin American justice data; 109438 Namati global knowledge hub)."
+}
