@@ -1,0 +1,34 @@
+{
+  "date": "2026-06-14",
+  "day_of_week": "sunday",
+  "mode": "consolidation",
+  "sources_processed": [],
+  "stats_per_source": {},
+  "total_new": 0,
+  "total_updated": 0,
+  "consolidation": {
+    "needs_review_in": 6,
+    "needs_review_resolved": 6,
+    "kept_after_review": 3,
+    "removed_after_review": 3,
+    "kept_records": [
+      {"award_id": "cordis:101039648", "new_relevance_score": 0.78, "new_tags": ["cluster_b_climate_land", "cluster_d_extractives", "cluster_c_legal_geography"]},
+      {"award_id": "cordis:101069653", "new_relevance_score": 0.55, "new_tags": ["cluster_b_just_transition"]},
+      {"award_id": "cordis:101265415", "new_relevance_score": 0.55, "new_tags": ["cluster_b_just_transition"]}
+    ],
+    "removed_records": [
+      {"award_id": "cordis:101069529", "reason": "no land/tenure/property/rural component; coordination network for climate/energy/mobility R&I"},
+      {"award_id": "cordis:101149684", "reason": "legal-pluralism frame applied to international environmental law enforcement, no land/rural intersection"},
+      {"award_id": "cordis:101222882", "reason": "law of loss for workers/businesses/consumers; agriculture appears only as sectoral case, not land/tenure question"}
+    ],
+    "tag_backfills": [
+      {"award_id": "cordis:101281742", "new_tags": ["cluster_b_climate_land", "cluster_c_legal_geography"]},
+      {"award_id": "cordis:101161789", "new_tags": ["cluster_c_legal_consciousness"]}
+    ],
+    "corpus_size_before": 32,
+    "corpus_size_after": 29,
+    "weekly_summary": "runs/2026-W24/weekly_summary.md"
+  },
+  "runtime_seconds": null,
+  "notes": "First Sunday consolidation since corpus scaffolding on 2026-04-21. Resolved all six needs_review records (3 kept with adjusted scores/tags, 3 removed as false positives). Backfilled tags on two high-relevance records that had been committed with empty thematic_tags. Generated 2026-W24 weekly summary with cluster distribution, filter-quality observations, and classifier-adjustment suggestions for future weekday runs."
+}
