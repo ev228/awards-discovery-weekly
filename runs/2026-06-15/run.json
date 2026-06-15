@@ -1,0 +1,53 @@
+{
+  "date": "2026-06-15",
+  "day_of_week": "monday",
+  "sources_processed": [
+    "ukri_gtr"
+  ],
+  "stats_per_source": {
+    "ukri_gtr": {
+      "raw": 480,
+      "raw_per_term": {
+        "land tenure": 30,
+        "land rights": 30,
+        "land governance": 30,
+        "land titling": 30,
+        "agrarian reform": 30,
+        "communal land": 30,
+        "indigenous land": 30,
+        "property rights rural": 30,
+        "climate adaptation land": 30,
+        "climate displacement land": 30,
+        "just transition rural": 30,
+        "environmental governance tenure": 30,
+        "legal geography": 30,
+        "legal consciousness": 30,
+        "legal pluralism land": 30,
+        "critical property": 30
+      },
+      "pool_after_dedupe": 416,
+      "passed_text_filter": 190,
+      "enriched": 31,
+      "errors": [
+        {
+          "phase": "org",
+          "pid": "EBE4B98B-E171-4014-A67D-0BC8FA66B4BF",
+          "error": "failed https://gtr.ukri.org/gtr/api/organisations/BFE41CB6-4B8A-4082-B96B-3DFEFE793924: 404 Client Error: Not Found for url: https://gtr.ukri.org/gtr/api/organisations/BFE41CB6-4B8A-4082-B96B-3DFEFE793924"
+        },
+        {
+          "phase": "org",
+          "pid": "BB8894E8-4AB0-4BC6-A4AE-A287D7E63DBB",
+          "error": "failed https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC: 404 Client Error: Not Found for url: https://gtr.ukri.org/gtr/api/organisations/47649064-FCD1-4D7A-A5AA-31B69B9BDFFC"
+        }
+      ],
+      "runtime_seconds": 168.8,
+      "new": 29,
+      "updated": 0,
+      "notes": "initial UKRI sweep (730-day window) on first Monday; pre-existing CORDIS corpus left untouched"
+    }
+  },
+  "total_new": 29,
+  "total_updated": 0,
+  "runtime_seconds": 168.8,
+  "notes": "Monday slot: UKRI Gateway to Research. Initial UKRI ingest; 29 new awards committed. 19 flagged needs_review for human triage."
+}
