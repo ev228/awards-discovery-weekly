@@ -1,0 +1,25 @@
+{
+  "date": "2026-06-16",
+  "day_of_week": "tuesday",
+  "sources_processed": [
+    "cordis"
+  ],
+  "stats_per_source": {
+    "cordis": {
+      "raw": 909,
+      "unique": 454,
+      "relevant": 17,
+      "new": 13,
+      "updated": 2,
+      "dropped_false_positives": 24,
+      "errors": [],
+      "lookback_days": 60,
+      "queries_run": 24,
+      "notes": "Lookback widened to 60 days to cover ~8-week gap since previous Tuesday harvest on 2026-04-21. First-pass keyword scorer flagged 41 candidates; manual second-pass review dropped 24 false positives (materials science, oncology, climate-modeling tools, agricultural-data platforms, wetland restoration, urban-planning) where the only Cluster A/B signal was lexical overlap on 'property' or 'climate adaptation' with no socio-legal dimension. Per-record scoring/tagging overrides applied for 14 kept records."
+    }
+  },
+  "total_new": 13,
+  "total_updated": 2,
+  "runtime_seconds": 1481,
+  "notes": "Resumed Tuesday cadence after 8-week unattended gap. Next normal Tuesday run can revert to a 7-day lookback. Recommend tightening keyword scorer to require an explicit tenure/governance/rights/community-property secondary signal alongside 'climate adaptation', and to gate Cluster C tags on full phrases (legal geography / legal consciousness / critical property theory) rather than the bare word 'property'."
+}
