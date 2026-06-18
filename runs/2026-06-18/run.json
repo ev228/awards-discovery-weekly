@@ -1,0 +1,35 @@
+{
+  "date": "2026-06-18",
+  "day_of_week": "thursday",
+  "sources_processed": ["british_academy", "leverhulme"],
+  "stats_per_source": {
+    "british_academy": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "All endpoints under www.thebritishacademy.ac.uk return HTTP 403 Cloudflare 'Just a moment...' JS challenge. Tested: /funding/, /funding/small-research-grants/, /funding/global-professorships/, /funding/mid-career-fellowships/, /funding/newton-international-fellowships/, /funding/writing-workshops/, /funding/knowledge-frontiers/, /wp-json, /sitemap.xml, /feed/. Same 403 via curl (HTTP/1.1, HTTP/2, TLS 1.3), Python requests with full browser headers, and Claude WebFetch. robots.txt itself returns 200 (Crawl-delay 30) but every other path is challenged.",
+        "Wayback Machine availability API confirms snapshots exist for some scheme pages but are 9+ months stale (e.g., /funding/global-professorships/ last snapshot 2025-09-12); not useful for daily new-award discovery."
+      ],
+      "notes": "blocked"
+    },
+    "leverhulme": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "All endpoints under www.leverhulme.ac.uk return HTTP 403 Cloudflare JS challenge. Tested: /funded-projects, /listings, /research-project-grants, /philip-leverhulme-prizes, /international-academic-fellowships, /research-leadership-awards, /news/RPG2026, /wp-json, /sitemap.xml. Same 403 across curl, Python requests, and WebFetch.",
+        "grants.leverhulme.ac.uk redirects unauthenticated requests to /login.aspx — private grant management portal, not a public listing.",
+        "Wayback Machine snapshots for Leverhulme funded-projects/listings pages return NONE for the canonical paths; old snapshots (Dec 2023) for /philip-leverhulme-prizes and /international-academic-fellowships are too stale.",
+        "360Giving / GrantNav does not have Leverhulme Trust as a publishing funder (funder filter returns DEFRA / R S Macdonald, indicating Leverhulme is not in the corpus)."
+      ],
+      "notes": "blocked"
+    }
+  },
+  "total_new": 0,
+  "total_updated": 0,
+  "runtime_seconds": 0,
+  "notes": "Hard infrastructure blocker for Thursday sources. Both funders sit behind Cloudflare Turnstile/JS challenge that cannot be solved from this headless environment. Recommend: (a) wire up a headless browser (Playwright with stealth) running outside the routine that publishes harvested HTML to a relay endpoint this routine can fetch, OR (b) request data licensing access from each funder directly, OR (c) substitute Thursday with secondary surrogates (UKRI GtR awards co-funded by Leverhulme/BA; university press releases) — adjust source-day mapping in the routine config. No new commits to corpus.jsonl; manifest unchanged."
+}
