@@ -1,0 +1,42 @@
+{
+  "date": "2026-06-20",
+  "day_of_week": "saturday",
+  "sources_processed": [
+    "idrc",
+    "anid",
+    "capes_cnpq"
+  ],
+  "stats_per_source": {
+    "idrc": {
+      "raw": 926,
+      "relevant": 16,
+      "new": 16,
+      "updated": 0,
+      "errors": []
+    },
+    "anid": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "anid: portal anid.cl/concursos/resultados/ devuelve 404 (paths cambiados) y rutas alternas detrás de CloudFront 403; repositorio.anid.cl es SPA Angular sin REST endpoint accesible públicamente"
+      ],
+      "notes": "partial — fuente bloqueada"
+    },
+    "capes_cnpq": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "capes: dadosabertos.capes.gov.br responded with read-timeout (>12s); no record-level grant API exposed — datasets son CSV bulk; requiere ingest dedicado por dataset"
+      ],
+      "notes": "partial — fuente con timeouts persistentes"
+    }
+  },
+  "total_new": 16,
+  "total_updated": 0,
+  "runtime_seconds": 120,
+  "notes": "Latin American sources: IDRC reachable via DSpace REST (idl-bnc-idrc.dspacedirect.org); ANID y CAPES bloqueadas (WAF/timeouts). Records derivados de publicaciones IDRC con idrc.project.number — usados como proxy de adjudicación (no hay endpoint público de awards directos)."
+}
