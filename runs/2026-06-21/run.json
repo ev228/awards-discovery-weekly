@@ -1,0 +1,21 @@
+{
+  "date": "2026-06-21",
+  "day_of_week": "sunday",
+  "mode": "consolidation",
+  "sources_processed": [],
+  "stats_per_source": {},
+  "consolidation": {
+    "needs_review_resolved": 6,
+    "needs_review_remaining": 0,
+    "promoted": 1,
+    "demoted": 1,
+    "confirmed_marginal": 4,
+    "by_cluster_shards_rebuilt": true,
+    "weekly_summary_path": "runs/2026-W25/weekly_summary.md",
+    "diff_log_path": "updates/2026-06-21.jsonl"
+  },
+  "total_new": 0,
+  "total_updated": 6,
+  "runtime_seconds": null,
+  "notes": "Sunday consolidation: reviewed all six needs_review records from the seeding run, applied per-record relevance recalibration with diffs logged to updates/2026-06-21.jsonl, regenerated normalized/by_cluster/*.jsonl from canonical thematic_tags, and produced the weekly summary at runs/2026-W25/weekly_summary.md. No new sources were harvested."
+}
