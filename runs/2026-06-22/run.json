@@ -1,0 +1,23 @@
+{
+  "date": "2026-06-22",
+  "day_of_week": "monday",
+  "sources_processed": [
+    "ukri_gtr"
+  ],
+  "stats_per_source": {
+    "ukri_gtr": {
+      "raw": 2850,
+      "pool_unique": 2290,
+      "relevant": 130,
+      "skipped_by_window_filter": 118,
+      "new": 12,
+      "updated": 0,
+      "errors": [],
+      "notes": "initial UKRI sweep; 730-day window applied post-enrichment using /funds start dates"
+    }
+  },
+  "total_new": 12,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Monday — UKRI Gateway to Research. First UKRI run; corpus previously held only CORDIS records."
+}
