@@ -1,0 +1,20 @@
+{
+  "date": "2026-06-23",
+  "day_of_week": "tuesday",
+  "sources_processed": ["cordis"],
+  "stats_per_source": {
+    "cordis": {
+      "raw": 775,
+      "relevant": 82,
+      "new": 66,
+      "updated": 11,
+      "unchanged": 5,
+      "errors": [],
+      "notes": "33 cluster-term queries across CORDIS search JSON API; up to 4 pages × 50 results per term; politeness sleep 2s between requests."
+    }
+  },
+  "total_new": 66,
+  "total_updated": 11,
+  "runtime_seconds": null,
+  "notes": "Gap of ~63 days since previous run (2026-04-21) — captured both new signings and accumulated backlog. Improved scorer (broader cluster A patterns: land restitution, land law, land claims, customary tenure, etc.) and tech/disaster-engineering negatives to suppress false positives like '3D printing for disaster areas'."
+}
