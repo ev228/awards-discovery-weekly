@@ -1,0 +1,26 @@
+{
+  "date": "2026-06-24",
+  "day_of_week": "wednesday",
+  "sources_processed": [
+    "nsf"
+  ],
+  "stats_per_source": {
+    "nsf": {
+      "raw": 1381,
+      "relevant": 2,
+      "new": 2,
+      "updated": 0,
+      "errors": [],
+      "queries_executed": 35,
+      "date_window": {
+        "start": "06/24/2024",
+        "end": "06/24/2026"
+      },
+      "notes": null
+    }
+  },
+  "total_new": 2,
+  "total_updated": 0,
+  "runtime_seconds": 93.9,
+  "notes": "First NSF sweep on this corpus; initial-window mode (24 months). Borderline probe at threshold 0.30 returned 0 candidates \u2014 filter is well-calibrated for NSF signal."
+}
