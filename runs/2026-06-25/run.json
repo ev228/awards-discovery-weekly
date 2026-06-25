@@ -1,0 +1,35 @@
+{
+  "date": "2026-06-25",
+  "day_of_week": "thursday",
+  "sources_processed": [
+    "british_academy",
+    "leverhulme"
+  ],
+  "stats_per_source": {
+    "british_academy": {
+      "raw": 265,
+      "relevant": 3,
+      "new": 3,
+      "updated": 0,
+      "errors": [],
+      "notes": "Live thebritishacademy.ac.uk blocked by Cloudflare bot challenge; data retrieved from Wayback Machine snapshots within last 6 months. Covered the BA/Leverhulme Small Research Grants 2024-25 page (latest available outcomes publication on 2024-25 awards) and the Postdoctoral Fellowships 2024-25 awards page."
+    },
+    "leverhulme": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        {
+          "endpoint": "https://www.leverhulme.ac.uk/funded-projects",
+          "error": "403 Cloudflare bot challenge; no recent Wayback snapshot of funded-projects page available."
+        }
+      ],
+      "notes": "Live leverhulme.ac.uk/funded-projects returns Cloudflare's 'Just a moment' bot challenge to non-browser clients, including this session's egress proxy. Wayback Machine CDX search found no archived snapshots of leverhulme.ac.uk/funded-projects in 2024-2026. Leverhulme co-funds the British Academy/Leverhulme Small Research Grants programme; the 30+ Leverhulme-funded SRG 2024-25 awardees that appear on the BA outcomes page are captured under source=british_academy with funder='The Leverhulme Trust' (none scored above threshold this run). No standalone Research Project Grants, Research Leadership Awards, or Philip Leverhulme Prizes captured this run."
+    }
+  },
+  "total_new": 3,
+  "total_updated": 0,
+  "runtime_seconds": 0.6,
+  "notes": "Live British Academy and Leverhulme websites returned 403 Cloudflare bot challenges via this session's egress proxy. British Academy outcomes pages recovered through the Wayback Machine: BA/Leverhulme SRG 2024-25 and BA Postdoctoral Fellowships 2024-25 (the most recent outcomes publications available in the archive within the last 6 months). Leverhulme has no usable Wayback coverage of its funded-projects page; reported partial."
+}
