@@ -1,0 +1,61 @@
+{
+  "date": "2026-06-27",
+  "day_of_week": "saturday",
+  "sources_processed": [
+    "idrc",
+    "anid",
+    "capes_cnpq"
+  ],
+  "stats_per_source": {
+    "idrc": {
+      "raw": 17,
+      "relevant": 10,
+      "new": 10,
+      "updated": 0,
+      "errors": [],
+      "notes": "Used sitemap-driven enumeration of /en/what-we-do/projects-we-support/project/{slug}; filtered to keyword-matching slugs with lastmod >= 2026-01-01; project search endpoint blocked (403). 17 candidates parsed, 10 met cluster-A/B/C bar."
+    },
+    "anid": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        {
+          "endpoint": "https://www.anid.cl/concursos/resultados/",
+          "error": "404 with restrictive WAF (CloudFront 403 on most paths)"
+        },
+        {
+          "endpoint": "https://repositorio.anid.cl/server/api/",
+          "error": "Angular SPA returns 404 for REST endpoints; no DSpace REST exposure"
+        },
+        {
+          "endpoint": "FONDECYT Regular 2026 PDF — fallo Nomina aprobados",
+          "error": "PDF lists project IDs/PI/grupo evaluación/institución only; no titles/abstracts to filter by Cluster A/B; abstract retrieval needs authenticated buscador"
+        }
+      ],
+      "notes": "partial — public adjudication PDF (FONDECYT Regular 2026, ~700 awards) downloadable but lacks titles/abstracts. Skipped granular import to avoid mass false positives; will need a dedicated abstract scraper to make this source actionable."
+    },
+    "capes_cnpq": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        {
+          "endpoint": "https://www.gov.br/cnpq/pt-br/canais_atendimento/links-rapidos/painel-resultados-projetos-pesquisa",
+          "error": "404"
+        },
+        {
+          "endpoint": "Agroecologia chamada (CNPq Nº 01/2025) — anexo-9/10 results PDFs",
+          "error": "PDF lists processo/PI/instituição/score only; no titles/abstracts in adjudication document"
+        }
+      ],
+      "notes": "partial — Chamada CNPq/SG-PR Nº 01/2025 (Agroecologia/Produção Orgânica) is thematically Cluster D rural-development but per spec Cluster D requires explicit jurídico-territorial component in abstract; titles/abstracts not embedded in result PDFs. Skipped to maintain precision."
+    }
+  },
+  "total_new": 10,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Latin America day. IDRC delivered the bulk of relevant adjudications (Amazon Indigenous land defenders, post-fire restoration in LatAm, Ecuador food systems). ANID and CAPES/CNPq sources surface adjudication lists but withhold titles/abstracts in their public documents — they will need authenticated buscadores (FONDECYT, Plataforma Carlos Chagas) or a dedicated Lattes-CV scraper to become actionable."
+}
