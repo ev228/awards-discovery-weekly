@@ -1,0 +1,16 @@
+{
+  "date": "2026-06-28",
+  "day_of_week": "sunday",
+  "mode": "consolidation",
+  "sources_processed": [],
+  "stats_per_source": {},
+  "review_resolved": 6,
+  "review_promoted": 1,
+  "review_dropped": 5,
+  "corpus_before": 32,
+  "corpus_after": 27,
+  "total_new": 0,
+  "total_updated": 1,
+  "runtime_seconds": 0.01,
+  "notes": "Sunday consolidation. Resolved 6 needs_review records carried over from the 2026-04-21 CORDIS bootstrap: 1 promoted (cordis:101039648, raised to 0.70 with cluster_a_land_governance and cluster_c_legal_consciousness added after re-reading the abstract's explicit case studies on large-scale land transfers and extractives); 5 dropped as below-threshold false positives in the broad just-transition / environmental-governance space. Audit trail in updates/2026-06-28.jsonl."
+}
