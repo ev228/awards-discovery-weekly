@@ -1,0 +1,25 @@
+{
+  "date": "2026-06-29",
+  "day_of_week": "monday",
+  "sources_processed": [
+    "ukri_gtr"
+  ],
+  "stats_per_source": {
+    "ukri_gtr": {
+      "raw": 13258,
+      "unique_after_dedupe_in_source": 9196,
+      "after_funder_filter": 4512,
+      "after_relevance_filter": 701,
+      "after_date_filter": 170,
+      "relevant": 170,
+      "new": 170,
+      "updated": 0,
+      "errors": [],
+      "notes": "initial UKRI pass; 730-day window; dates extracted from FUND links."
+    }
+  },
+  "total_new": 170,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Monday rotation: UKRI Gateway to Research. Queried 23 cluster keywords across ESRC/AHRC/NERC/SPF councils."
+}
