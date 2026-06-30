@@ -1,0 +1,22 @@
+{
+  "date": "2026-06-30",
+  "day_of_week": "tuesday",
+  "sources_processed": [
+    "cordis"
+  ],
+  "stats_per_source": {
+    "cordis": {
+      "raw": 145,
+      "unique": 127,
+      "relevant": 13,
+      "new": 11,
+      "updated": 1,
+      "errors": [],
+      "notes": "23 keyword queries across clusters A/B/C/D against CORDIS public search (contenttype=project, sourceUpdateDate >= 2026-04-01, 90-day window to bridge the 70-day rotation gap since the prior Tuesday run). 145 raw hits, 127 unique project IDs after dedup, 13 relevant after thematic scoring; 5 records landed in the 0.45 needs_review band — Sunday consolidation should adjudicate them."
+    }
+  },
+  "total_new": 11,
+  "total_updated": 1,
+  "runtime_seconds": 73,
+  "notes": "Tuesday rotation (CORDIS). Tightened relevance scoring vs the prior Tuesday run by adding a hard exclude for intellectual-property / battery / EV-charging text without a land/tenure anchor — caught 3 false positives in initial scoring (FORTIFY health-data IP framework, HUMAIN AI cultural-industries IP, TRAIN-FAST EV batteries). Also broadened partner-organisation collection to include 'associatedPartner' / 'thirdParty' org types, surfacing 1 material update on cordis:101106688 (ecMaxContribution changed; BIRZEIT UNIVERSITY joined as associated partner)."
+}
