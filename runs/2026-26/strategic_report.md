@@ -1,394 +1,427 @@
 # Reporte estratégico de inteligencia para propuestas de investigación
-**Semana ISO 2026-26 · Corte 2026-06-28 · Corpus consolidado de 27 adjudicaciones**
+**Semana ISO 2026-26 · Corte 2026-06-28 · Corpus consolidado de 1,395 adjudicaciones únicas (1,235 con relevance_score ≥ 0.5)**
 
-Este reporte sintetiza el corpus actual de proyectos adjudicados que el descubridor diario ha logrado normalizar hasta esta fecha. Su propósito es servir como dossier estratégico para diseñar y posicionar propuestas de investigación dirigidas a distintas fuentes de financiamiento, alrededor del perfil del investigador: estudios sociolegales críticos sobre propiedad, tenencia, gobernanza territorial y la intersección entre propiedad y cambio climático, con foco en América Latina, análisis comparado Reino Unido / Global Sur y land law en clave teórica.
+> **Erratum y nota metodológica.** Una versión previa de este reporte declaró erróneamente que el corpus contenía solo 27 registros CORDIS y que las fuentes UKRI / British Academy / Leverhulme / NSF / Nuffield / Ford / OSF / IDRC / agencias latinoamericanas "no habían sido recorridas". Esto era falso: la rutina diaria sí recorrió todas esas fuentes y empujó sus resultados al repositorio. El error fue de la sesión Claude que escribió el reporte: trabajó sobre un snapshot desactualizado de la rama local en lugar de jalar `origin/main`, y nunca inspeccionó las 70+ ramas `claude/eager-darwin-*` donde residían las corridas diarias adicionales. Tras unificar el estado real de `origin/main` (634 registros) con los registros únicos de cada rama (761 adicionales), el corpus consolidado contiene **1,395 adjudicaciones únicas** cubriendo 10 fuentes (UKRI Gateway to Research, CORDIS, OSF, Ford Foundation, IDRC, British Academy, NSF, Nuffield, Leverhulme y FAPESP). Este reporte rehecho refleja esa realidad.
 
-> ⚠️ **Limitación que condiciona toda lectura del documento.** El corpus actual proviene íntegramente del bootstrap de CORDIS realizado el 2026-04-21. Las otras fuentes asignadas a la rutina diaria (UKRI Gateway to Research lunes, NSF miércoles, British Academy + Leverhulme jueves, Nuffield + Ford + OSF viernes, IDRC + ANID + CAPES/CNPq sábado) no han sido recorridas aún. Las inferencias sobre "qué está siendo financiado" reflejan **fielmente el ecosistema ERC/Horizonte Europa/MSCA** pero deben matizarse para UKRI, NSF, fundaciones angloamericanas y agencias latinoamericanas hasta que esas fuentes se sumen.
+Este documento sirve como dossier estratégico para diseñar y posicionar propuestas de investigación dirigidas a distintas fuentes, alrededor del perfil del investigador: estudios sociolegales críticos sobre propiedad, tenencia, gobernanza territorial y la intersección entre propiedad y cambio climático, con foco en América Latina, análisis comparado Reino Unido / Global Sur y land law en clave teórica.
 
 ---
 
 ## 1. Resumen ejecutivo
 
-- **Volumen y composición**: 27 proyectos. 16 son ERC (10 Starting, 4 Consolidator, 2 Advanced), 9 son MSCA Postdoctoral Fellowships, 1 es Horizon Europe Cluster 6 (governance), 1 es Horizon 2020 Climate Action.
-- **Distribución temática**: la intersección clima × tierra/propiedad domina (12 proyectos), seguida de extractivismo (5), tenencia y gobernanza territorial (4+2), property theory y legal geography (5 entre clusters A y C), y desarrollo rural / pastoralismo (4).
-- **Geografía sustantiva**: América Latina aparece como objeto de estudio en 7 proyectos (Brasil, Colombia, Bolivia, Chile, México, Perú, Amazonía occidental); Sahel africano, MENA, Sudeste asiático y Sur global "compuesto" en otros 5; el resto está coordinado en Europa con casos comparados europeos.
-- **Concentración institucional**: Países Bajos (4), Bélgica (3), Alemania (2), Reino Unido (2), Irlanda (2), Dinamarca (2). Bélgica y Países Bajos son los hubs naturales para trabajo sociolegal sobre tierra y extractivismo en relación con el Sur global.
-- **Nichos competitivos saturados**: migración climática y loss & damage; conservación + tierra en periferias europeas; commons oceánicos.
-- **Nichos abiertos y rentables para el perfil del investigador**:
-  1. **Property theory aplicada a riesgo climático y reasentamiento** — los proyectos sobre adaptación rara vez tocan régimen de propiedad como variable explicativa.
-  2. **Land justice en transiciones energéticas latinoamericanas** — JUSTLANDING (Padova) abrió el espacio en UE; en LatAm no aparece todavía.
-  3. **Legal consciousness en disputas de tierra rurales latinoamericanas** — la única adjudicación con marco explícito de legal consciousness (LeGo, Berna) está sobre activismo climático urbano europeo.
-  4. **Reino Unido doméstico**: ninguna adjudicación del corpus aborda land law UK doméstico; este es un espacio para British Academy / Leverhulme cuando se incorporen.
-- **Patrón metodológico dominante**: diseño comparado de 2–4 casos país, etnografía multisituada, doctrinal-legal + cualitativo, y co-producción con comunidades. La metodología decolonial explícita es un diferenciador competitivo.
+- **Volumen y composición**: 1,395 adjudicaciones únicas; 1,235 con score ≥ 0.5; 823 con score ≥ 0.7; 126 con score ≥ 0.90 (encaje perfecto). 295 registros marcados como `needs_review` esperan revisión humana.
+- **Fuentes representadas y participación de cada una en el corpus relevante (≥0.5)**:
+
+| Fuente | n ≥0.5 | n ≥0.7 | % del corpus |
+|---|---:|---:|---:|
+| UKRI Gateway to Research | 719 | 507 | 58% |
+| Ford Foundation | 103 | 48 | 8% |
+| OSF (Open Society Foundations) | 107 | 79 | 9% |
+| CORDIS (ERC / MSCA / Horizon) | 105 | 46 | 8% |
+| IDRC | 101 | 83 | 8% |
+| British Academy | 58 | 37 | 5% |
+| NSF | 29 | 14 | 2% |
+| Leverhulme | 6 | 5 | <1% |
+| Nuffield Foundation | 6 | 3 | <1% |
+| FAPESP | 1 | 1 | <1% |
+
+- **Distribución temática** (registros con score ≥0.5):
+  - clima × tierra/propiedad: 506
+  - propiedad: 263
+  - gobernanza territorial: 213
+  - desarrollo rural: 186
+  - tenencia: 183
+  - just transition: 138
+  - extractivismo: 125
+  - property theory: 68
+  - legal geography: 49
+  - legal consciousness: 32
+- **Geografía sustantiva**: Reino Unido como objeto aparece en 339 records (de ellos 312 UKRI); América Latina en 242 (Brasil 89, Colombia 42, Perú 37, Bolivia 33, Ecuador 21, México 17 + Latinoamérica genérica 96); África en 136 (Sudáfrica 39, Kenia 28, Uganda 16); Sur global 110; India 35; Indonesia 21; Estados Unidos 31.
+- **Concentración institucional UK** (los hosts repetidos del corpus): Edinburgh (29), Sheffield (24), Exeter (24), Leeds (24), Newcastle (22), UCL (21), Cambridge (21), LSE (19), Cardiff (19), Sussex (18), East Anglia (18), Bristol (17), Manchester (16), Birmingham (15), Glasgow (14), King's (13), Queen Mary (10), Warwick (8), York (8), Goldsmiths (8), St Andrews (8), Nottingham (7), Aberdeen (7). Esto invalida una de las afirmaciones más débiles del reporte anterior: **no hay "hueco UK doméstico" — al contrario, UKRI es el ecosistema mejor cubierto del corpus**.
+- **Rangos de montos por moneda**: GBP n=469, mediana £179K, máx £10.7M; EUR n=105, mediana €1.37M, máx €15.2M; USD n=232, mediana $200K, máx $21.3M; CAD n=26, mediana $880K, máx $2.4M.
+- **Vehículos de financiación más representados** (los que conviene tener en el radar de planificación de propuestas): ESRC Research Grants (298), ESRC/AHRC Studentships (295), MSCA PF (24), ERC StG (15), Ford Natural Resources and Climate Justice (60+), British Academy Knowledge Frontiers (10), British Academy/Leverhulme Small Research Grants (10), IDRC Climate-Resilient Food Systems + Democratic and Inclusive Governance.
 
 ---
 
-## 2. Panorama de financiadores y vehículos
+## 2. Panorama por fuente — qué financia cada una y cómo posicionarse
 
-### 2.1 European Research Council — el eje central
+### 2.1 UKRI Gateway to Research — 719 records ≥0.5 (la fuente dominante)
 
-**Starting Grant (10/27, ≈€1.4M–€1.5M, 5 años)** es el instrumento más representado. Es el vehículo natural para investigadoras/es PhD+2-7 que quieren constituir grupo propio. Los proyectos exitosos en este corpus combinan:
-- una **claim teórica fuerte** explícita en el resumen (por ej. "infrastructural political ecology", "land-sensitive just transition", "legal governmentality of climate activism"),
-- una **innovación metodológica nombrada** (decolonial methodology, ethnography of strategic litigation, more-than-human histories),
-- un **diseño de casos múltiples** que tensiona Norte/Sur o cruza tradiciones jurídicas.
+**Composición por funder dentro de UKRI**: ESRC + ESRC Standard ~325 records, AHRC + AHRC Standard ~178, NERC + NERC Standard ~133, otros (ISCF, GCRF, MRC con cruces) ~80.
 
-**Consolidator Grant (4/27, ≈€1.9M–€2M, 5 años)**: para investigadoras/es PhD+7-12. Aquí encontramos los proyectos más ambiciosos en escala (IberLAND con seis estudios de caso interimperiales; BLUEPRINTS con tres ciudades en tres continentes; TransRein con periodización 1550–1800). El patrón ganador es **alcance comparado a gran escala** sostenido por un equipo más numeroso.
+**Tipos de adjudicación más comunes**:
+- **Research Grants** (298 totales en el corpus): el formato grande, típicamente £150K–£1M, 24–48 meses.
+- **Studentships** (295 totales): doctorados financiados, sin monto monetario en muchos casos. Útiles para perfilar el "qué se está investigando" pero no replicables como vehículo individual para un PI.
+- **Fellowships** (70 totales): ESRC New Investigator, ESRC Future Leaders, AHRC Leadership, Newton International (operado parcialmente vía UKRI), Knowledge Frontiers.
+- **Research and Innovation / Collaborative R&D / ODA** (40+): incluye GCRF-derivados con foco Sur global.
 
-**Advanced Grant (2/27, €2.1M–€2.5M, 5 años)**: para investigadoras/es senior consolidadas/os. LANDRESPONSE (NMBU) y S-OIL (TNI) representan los dos modelos: agenda interdisciplinaria empírica intensiva (Sahel) y agenda de policy crítica con etnografía multipaís (Sur global).
+**Patrones que aparecen reiteradamente entre los hits UK ≥0.90**:
+- Estudios sociolegales sobre tenencia comunal en Escocia ("Reversing the Gaze: Knowledge Stories and the Struggles for Community Land Rights in Scotland", Royal Agricultural University, £222K).
+- Diseño legislativo para gobernanza ecológica del suelo en UK ("Back to the land: legislative design for ecological land governance in the UK", University of Sussex — studentship).
+- Disputas constitucionales sobre tierra en Brasil con marco *lawscapes* (AHRC studentship).
+- Litigios estratégicos como herramienta de política regulatoria (varios studentships, incluyendo "Litigating Diets in LatAm and the Caribbean", ESRC).
+- Estudios poscoloniales sobre territorialidad palestino-latinoamericana (Sussex Fellowship AHRC £197K).
+- Quilombolas y defensa colectiva de mujeres (Studentship ESRC).
+- Observatorio de pueblos indígenas para emergencias climáticas-sanitarias (University of Leeds, NERC £474K, Argentina/Bolivia/Perú/India).
 
-**Insight clave**: las dos ediciones del calendario ERC más prometedoras para el perfil sociolegal latinoamericanista son **StG** (entrada) y **AdG** (consolidación con carrera larga). El CoG queda como objetivo de medio plazo si se acumula track record. Los paneles relevantes son **SH2** (Institutions, Values, Environment and Space) y **SH5** (Cultures and Cultural Production) para legal geography y critical legal studies; **SH3** (The Social World) para sociolegal+climate.
+**Implicaciones estratégicas**:
+1. **UKRI es el vehículo natural para un perfil sociolegal UK doméstico o UK–LatAm comparado**. Para un investigador con sede UK o asociación con host UK, los instrumentos más alineados son:
+   - **ESRC New Investigator Grant** (£100K–£300K, 24 meses): la entrada para PhD+2-7. Calls anuales.
+   - **ESRC Research Grant** (£350K–£1M, 24–36 meses): para PI con track consolidado.
+   - **ESRC Future Leaders Fellowship** (£1M+, 4–7 años): instrumento de máxima ambición.
+   - **AHRC Standard Route Grants** (similares a ESRC pero con marco artístico-humanístico): muy receptivo a legal geography, constitutional studies, decolonial methodologies.
+   - **NERC Standard Grants** + cruces con AHRC/ESRC vía iniciativas como "Highlight topics" — para propuestas climáticas con anclaje sociolegal real.
+   - **GCRF/Newton-Latin America strands**: aunque GCRF perdió volumen tras 2021, esquemas sucesores siguen el patrón "UK PI + Global South CoI". Verificar disponibilidad activa antes de planificar.
+2. **Hosts top por afinidad temática**:
+   - Critical legal studies y property: **University of Sussex** (multiple Fellowships y studentships sobre territorialidad LatAm, Caribbean, descolonialidad), **University of East Anglia** (Mid-Career Fellowship "Everyday lawfare" sobre legalismo autoritario), **Goldsmiths**.
+   - Political ecology y legal geography: **University of Manchester** (Global Development Institute), **University of Edinburgh**, **University of Sheffield** (Geography and Planning).
+   - Climate adaptation + tenure: **University of Leeds** (Indigenous Peoples Observatory Network), **Queen Mary** (Climate Stress, Housing Precarity), **King's College London**.
+   - Property theory + UK doméstico: **University of Oxford** (Land inequality politics), **LSE** (Department of Geography and Environment, ahora con Kasia Paprocki como Philip Leverhulme Prize 2025).
 
-### 2.2 MSCA Postdoctoral Fellowships — la palanca de movilidad
+### 2.2 IDRC (International Development Research Centre, Canada) — 101 records ≥0.5
 
-**9/27 proyectos, €226K–€334K, 24–36 meses.** Es el instrumento perfecto para una/un postdoc que quiere cambiar de host institution y/o salir/entrar a Europa. Patrones:
-- **European Fellowships** (2 años): host europeo, sin secondment obligatorio fuera de UE.
-- **Global Fellowships** (3 años): 1-2 años fuera de UE + retorno. HI-LANDeS (UGent + UTA Chile + Agua Sustentable Bolivia) es el ejemplo prototípico: combina universidad europea + universidad latinoamericana + ONG operativa.
-- VIZPROP (Birzeit), JUSTLANDING (Padova), HI-LANDeS (UGent), PluriCarb (Copenhagen) y UNWIND (UCD) muestran que **un supervisor con perfil consolidado en el tema es decisivo**: cada uno menciona explícitamente al supervisor.
+**El vehículo más alineado con el perfil del investigador** entre las fuentes recorridas. Programas de IDRC representados en el corpus:
+- **Climate-Resilient Food Systems**.
+- **Democratic and Inclusive Governance**.
+- **Foundations for Innovation** (algunos cruces).
+- **IDRC Funded Project** genérico (proyectos archivados sin programa visible al nivel de item — corresponde mayormente a histórico antes de 2018).
 
-**Insight clave**: para un investigador latinoamericanista basado en LatAm, el Global Fellowship con UE como host primario y institución latinoamericana como secondment es el camino más limpio para movilizar el corpus actual.
+**Hits emblemáticos**:
+- "Strategies for climate defenders and Indigenous peoples' rights in the Amazon" (Derecho, Ambiente y Recursos Naturales — Perú, CAD$1.05M; Brasil/Colombia/Perú) — score 1.0.
+- "Towards just and sustainable land allocation for Southeast Asia's farmers displaced by climate change" (Chiang Mai University, CAD$700K) — score 1.0.
+- "Land Seizures in Northern Colombia and their effect on the Peasant Movement" (score 0.95).
+- "Access to Justice for Indigenous and Peasant Women in Colombia and Guatemala" (score 0.95).
+- "Impacts of the development of the lithium industry in Indigenous territories of Argentina, Chile, Bolivia" (Observatorio Ciudadano — Chile, CAD$950K) — score 0.90.
+- "Adaptation to Climate Change and Equity in Rural Colombia: the Role of Water Governance" (score 0.85).
+- "RIMISP: Core Support for Rural Development Research Phase 2" (Bolivia, Ecuador, Latinoamérica, Nicaragua).
+- "Fair Access to and Benefit Sharing of Genetic Resources: National Policy Development (Chile)" (score 0.85).
 
-### 2.3 Horizon Europe Cluster 6 + Climate Action — vehículos consorciales
+**Implicaciones estratégicas**:
+- IDRC financia **directamente a investigadores y organizaciones latinoamericanas**, sin necesidad de un host europeo o norteamericano. Esto lo hace particularmente útil para una propuesta dirigida desde una institución latinoamericana (FLACSO, Universidad Diego Portales, CEPAL, RIMISP, DAR, Universidad de los Andes, etc.).
+- Llamados activos y recurrentes a vigilar: "Climate-Resilient Food Systems", "Democratic and Inclusive Governance", "Education and Science", convocatorias regionales LACRO.
+- Modelo de proyecto: típicamente consorcios multipaís LatAm (3–4 países), con un coordinador técnico-académico y socios CSO/CBO. Plazos 30–48 meses. Montos CAD$500K–CAD$1.5M.
+- Aliados regionales que aparecen como receptores: **DAR Perú**, **RIMISP**, **Observatorio Ciudadano (Chile)**, **CESEC (Brasil)**, **CIDHA (UFPA Brasil)**. Cualquiera de ellos puede ser host o coordinador en una propuesta IDRC.
 
-**LAMASUS (€5M) y HABITABLE (€6.8M)** son consorcios grandes (20+ socios) liderados por instituciones técnicas o de policy. **No son vehículos para un PI individual sociolegal**, pero sí son donde un investigador sociolegal puede entrar como WP-leader o partner si se conecta con un consorcio en formación. **Cluster 6 (Food, Bioeconomy, Natural Resources, Agriculture and Environment)** es el espacio más relevante para tenencia rural; **Cluster 5 (Climate, Energy and Mobility)** es donde caen las propuestas climáticas que no terminan funcionando para nuestro perfil (los falsos positivos que dropeamos en la consolidación de hoy fueron precisamente Cluster 5).
+### 2.3 Ford Foundation — 103 records ≥0.5
 
-### 2.4 Calendarios típicos (referencia para planificación)
+**Portafolio principal**: "Natural Resources and Climate Justice" (60+ grants identificados) — esta es la línea programática que financia trabajo territorial con comunidades indígenas y campesinas en LatAm, África y Asia. Otros portafolios con cruces: "Civic Engagement and Government" (7+) y "Global Governance".
 
-| Vehículo | Apertura típica | Cierre típica | Decisión | Inicio earliest |
-|---|---|---|---|---|
-| ERC Starting | jul | oct | jun siguiente | sep ese año |
-| ERC Consolidator | sep | feb | nov | abr siguiente |
-| ERC Advanced | may | ago | abr siguiente | sep siguiente |
-| MSCA PF | abr | sep | feb siguiente | sep siguiente |
-| Horizon CL5/CL6 | en bloque | variable | ~9 meses | variable |
+**Patrón de receptores** — Ford NO suele financiar académicos individuales sino **organizaciones territoriales y articuladoras**:
+- **APOINME** (Articulação dos Povos Indígenas do Nordeste, Minas Gerais e Espírito Santo, Brasil) — múltiples grants $200K–$470K para titulación indígena, transición energética justa, articulación nacional.
+- **COPINH** (Honduras) — autonomía y defensa territorial Lenca, $300K.
+- **APIB** (Articulação dos Povos Indígenas do Brasil) — via APOINME.
+- **Popular Indigenous Regional Council of Xpujil (México)** — formación de liderazgo $110K.
+- **CIDHA / Federal University of Pará** — participación quilombola e indígena en mitigación de GEI $50K.
+- **ANMIGA** (Guardiãs da Ancestralidade, Brasil) — mujeres indígenas $100K.
+- **CESeC Brasil** — narrativas sobre impacto $100K.
+- **NRGI** (Natural Resource Governance Institute) — soporte general $500K.
+- **International Land Coalition** — $350K.
+- **SEPIA** (Seminario Permanente de Investigación Agraria, Perú) — $120K.
+- **Sam Moyo African Institute for Agrarian Studies** — $75K.
 
-El próximo MSCA PF abre alrededor de abril–mayo 2026; la próxima ERC StG abre ~julio 2026 con cierre octubre. Tener una propuesta lista en septiembre es el horizonte realista de planificación con la información actual.
+**Implicaciones estratégicas**:
+- Ford **no es vehículo de propuesta académica directa**. Sí es un mapa preciso de **organizaciones latinoamericanas operativas** con las que un proyecto académico puede aliarse para co-producción, secondment de MSCA/Marie Curie, o colaboración en GCRF/IDRC.
+- Para una propuesta que requiera "partner organization based in LatAm", APOINME, COPINH, NRGI, ILC, RIMISP y SEPIA son nombres consolidados y respetados por evaluadores.
+
+### 2.4 CORDIS — 105 records ≥0.5 (ya cubierto en detalle en el reporte anterior, pero ahora con corpus completo)
+
+**Composición**: 27 ERC (10 StG, 4 CoG, 2 AdG, más adicionales identificados en otras corridas), 16 MSCA Postdoctoral Fellowships activos, 22 European Commission Horizon Europe / Horizon 2020, 11 MSCA específicamente, esquemas adicionales.
+
+Los proyectos prototípicos analizados en el reporte previo (IberLAND, LANDRESPONSE, JUSTLANDING, Strategic Litigators, etc.) siguen siendo válidos. **Lo que el corpus completo añade**:
+
+- **MSCA H2020-MSCA-IF-2017** "Why farm and field size matters: Exploring their role for food security and sustainable agriculture in South America" (Helmholtz UFZ, €225K) — referente metodológico para perfil cuantitativo + foco LatAm.
+- **MSCA Postdoctoral Fellowship** "VITAE — Vital Interpretations of Trans-ecologies Animacy and Epistemologies" (Univerzita Karlova, €233K, 2026–2029) — investiga cómo definiciones occidentales vs indígenas de "vida" reconfiguran gobernanza ambiental europea. Caso de estudio: comunidades Embera, Misak y Kogi en Colombia. **Referente cercanísimo al perfil del investigador**.
+- Numerosos esquemas ERC StG y CoG no cubiertos en el reporte previo emergen al inspeccionar el corpus completo.
+
+### 2.5 OSF (Open Society Foundations) — 107 records ≥0.5
+
+**Patrón**: la base de datos OSF agrupa grants a organizaciones por temas. La mayoría de los hits son adjudicaciones a CSOs/CBOs/NGOs por montos pequeños y medianos ($10K–$250K), sin convocatoria competitiva explícita visible.
+
+**Receptores representativos en el corpus**:
+- **The Global Initiative for Economic, Social and Cultural Rights** ($20K).
+- **Pastoral Women Council** (Tanzania) — $74K.
+- **Institute for Law and Environmental Governance (ILEG)** (Kenia) — $220K.
+- **Sam Moyo African Institute for Agrarian Studies** (Zimbabwe) — $75K.
+- **CESeC Brasil** (narrativas sobre impacto policial-territorial) — $100K.
+- **South Central Peoples Development Association** (Guyana) — $200K — climate change y comunidades indígenas Wapichana.
+- **Horizontal** (México) — $70K–$80K — periodismo de territorio.
+- **1DigitTV Ltd** — $15K.
+
+**Implicaciones estratégicas**:
+- OSF NO es vehículo de propuesta académica directa. Sí es un excelente mapa de la **infraestructura cívico-comunitaria con la que aliar una propuesta académica de investigación-acción participativa** o de co-producción con comunidades. Para propuestas IDRC, AHRC, MSCA con secondment, OSF da los nombres de los socios operativos.
+
+### 2.6 British Academy — 58 records ≥0.5, 37 con ≥0.7
+
+**Esquemas representados en el corpus**:
+- **Knowledge Frontiers: International Interdisciplinary Research Projects** (10 hits): el vehículo de mayor amplitud para perfil UK–Global South. £200K–£300K, 24 meses. Equipos bilaterales UK + Global South.
+- **British Academy/Leverhulme Small Research Grants** (10 hits 2025): £5K–£10K, semilla y movilidad.
+- **Mid-Career Fellowships** (varios): £150K, 10 meses sabbatical.
+- **Newton International Fellowships** (4+ hits 2022): para investigadores postdoc no-UK que vienen a UK; £100K–£110K, 24 meses.
+- **Wolfson Fellowships** y **Wolfson Foundation**: en cooperación con British Academy.
+- **Global Convening Programmes**: para articular comunidades internacionales.
+- **Urban Infrastructures of Well-Being**: programa temático ad hoc.
+
+**Hits prototípicos**:
+- "Digital Enclosures: Automating Property in Contemporary Urban India" (University of Nottingham, £130K, Wolfson Fellowship) — score 1.0.
+- "Energising Landscapes: lands, livelihoods, and energy infrastructures in Ghana" (Newcastle, £300K, Knowledge Frontiers) — score 1.0.
+- "'Green' interventions risk exacerbating existing inequalities, unless designed to ensure just transition" (£299K, Knowledge Frontiers, Scotland + LatAm) — score 1.0. Marco *green precarity*. **Es la propuesta más cercana a su perfil que aparece en todo el corpus.**
+- "Climate Stress, Housing Precarity, and Health Inequities: Reterritorialisation Practices" (Queen Mary, £294K, Knowledge Frontiers) — score 1.0.
+- "Just Transition and Diverse Temporo-Spatialities of Infrastructures in Indigenous Territories" (Global Convening) — score 0.90.
+- "Tropical Peatland Climate Resilience" (Knowledge Frontiers 2021) — score 0.90.
+- "Everyday lawfare: what can we learn about authoritarian legalism from below?" (East Anglia, £140K, Mid-Career 2026) — score 0.85.
+- "River Restoration as Decolonial Transition" (Aberdeen, £9K, Small Research Grants 2025) — score 0.85.
+- "Grassroots organizing for a just energy transition: windfarm development projects" (Manchester Met, £10K, Small Research Grants 2025).
+
+**Implicaciones estratégicas**:
+- **British Academy Knowledge Frontiers** es el instrumento de mayor "fit" con el perfil del investigador: bilateral UK + Global South, marco interdisciplinario, montos medianos suficientes para 2 años de trabajo de campo. Próxima call típicamente abre en octubre con cierre en enero.
+- **Newton International Fellowships** son la entrada natural si el investigador necesita afiliación UK temporal con financiamiento competitivo.
+- **Small Research Grants 2025-26** (co-financiado con Leverhulme) son ideales para semillas: £5K–£10K, propuestas breves, alta tasa de aprobación. Permite financiar una preparación de propuesta mayor.
+
+### 2.7 NSF (National Science Foundation, US) — 29 records ≥0.5
+
+**Programas relevantes en el corpus**:
+- **Cultural Anthropology** (incluyendo EAGER y DDRI).
+- **HEGS-DDRI** (Human-Environment and Geographical Sciences Doctoral Dissertation Research Improvement).
+- **ASSP** (Arctic Social Science).
+- **DYN COUPLED NATURAL-HUMAN (DISES)** — Cornell con $1.79M sobre paisaje y comunes polinizadores.
+- **EPSCoR RII: Focused EPSCoR Col** (cifras de $2.5M+ para resiliencia indígena).
+- **Climate Impact on Human Health (C2H2 EAGER)** — UAF $300K sobre Alaska Native communities y dieta tradicional.
+- **Economics** (cruces con derechos de herencia femenina) — Duke + Delaware $390K combinados.
+- **Standard Grants y Continuing Grants** estándar.
+
+**Hits emblemáticos**:
+- "EAGER: The Sociolegal Dynamics of Property in Post-Disaster Contexts" (UC Irvine, $28K, Cultural Anthropology) — score 0.95. **Perfilísimo para su agenda**.
+- "DISES: Do landscapes shape the emergence of institutions governing the pollinator commons?" (Cornell, $1.79M) — score 0.90.
+- "Marriage Market Effects of Strengthening Female Inheritance Rights" (Duke + Delaware) — score 0.80.
+- "Doctoral Dissertation Research: Adaptation and environmental governance amid changing landscapes" (Kansas State, $25K, HEGS-DDRI) — score 0.80.
+- "RCN: Co-creating Research for Just Arctic Future Infrastructure Transformations, Resilience and Equity" (GWU, $200K, ASSP) — score 0.80.
+- "Earth Partnership Indigenous Arts and Sciences (IAS): Centering Indigenous Land-based Learning" (Wisconsin–Madison, $1.96M) — score 0.75.
+
+**Implicaciones estratégicas**:
+- NSF financia principalmente a investigadores afiliados a instituciones US. Para un investigador latinoamericano sin afiliación US, los caminos son colaboración secundaria o partnerships con PIs US (UC Irvine, Cornell, GWU, UAF).
+- Para una propuesta sociolegal sobre propiedad y desastre/clima, "EAGER: Sociolegal Dynamics of Property in Post-Disaster Contexts" de UC Irvine es la referencia obligada y el equipo de UC Irvine (Cultural Anthropology) un interlocutor de alta afinidad.
+
+### 2.8 Leverhulme Trust — 6 records ≥0.5
+
+Aunque pocos en número, son **extraordinariamente alineados con el perfil**:
+
+- **Philip Leverhulme Prize 2025 — Kasia Paprocki (LSE, £100K)**: "political ecology of climate adaptation, development and agrarian change". Investiga cómo las legacy del imperio configuran la acción climática hoy, con base en su trabajo sobre la economía política de la adaptación climática en Bangladesh. **Es la persona más relevante para coautoría o asesoramiento académico para una propuesta sobre Ángulo A del reporte previo**.
+- **Philip Leverhulme Prize 2025 — Tom Cowan (Nottingham, £100K)**: "post-colonial urbanisation, digital urbanism, and political economy of land". Trabaja India ('agrarian city-making'). Modelo replicable a LatAm.
+- **Leverhulme Early Career Fellowship — Marcos Ouma (Manchester)**: "Data Justice, land struggles and right to the city in the global North and South". 36 meses, Manchester + Nairobi.
+- **Leverhulme Early Career Fellowship — Hannah Sender (Sheffield)**: "Making rent: property, kinship and mass displacement in Lebanese small towns".
+- **Leverhulme Early Career Fellowship — Kira Gartzou-Katsouyanni (Oxford)**: "Land inequality and the politics of place in advanced democracies" (Grecia, España, UK).
+- **Leverhulme Early Career Fellowship — Sheffield**: "The last place: thinking through the implications of security of tenure".
+
+**Implicaciones estratégicas**:
+- **Leverhulme Early Career Fellowship** (£100K, 3 años): vehículo nodriza para perfiles PhD+0-4. Se aplica via institución UK. Ideal si el investigador puede afiliarse a Manchester, Sheffield, Oxford, LSE o cualquier host UK con tradición en geografía crítica.
+- **Leverhulme Research Project Grants** (no aparecen en este corpus pero existen, £500K, 5 años) y **Research Leadership Awards** (£1M, 5 años) son los vehículos para PI consolidado.
+- **Philip Leverhulme Prize**: no es una propuesta — es un reconocimiento por nominación. Pero los premiados son interlocutores de primera línea.
+
+### 2.9 Nuffield Foundation — 6 records ≥0.5
+
+Foco UK doméstico, marco "Justice, Welfare". Hits:
+- "Transforming justice: The interplay of social change and policy reforms" (Main Grants, £2.5M).
+- "Racial equality since devolution" (Main Grants, £327K).
+- "Just neighbourhoods? Under-representation in UK community-led planning" (Reading).
+- "Holding on to home: tenancy sustainment in social housing" (Sheffield Hallam, £292K).
+- "Rural assets: policy and practice insights from the devolved nations" (Glasgow Caledonian, £200K).
+- "Access to justice in legal challenges to infrastructure projects" (York).
+
+**Implicaciones estratégicas**:
+- Vehículo apto solo para perfil UK doméstico con tema directamente vinculado a equidad social, sistema de justicia, vivienda social o devolución. No vehículo natural para propuesta latinoamericanista a menos que esté formulada como UK-anchored con caso comparado.
+
+### 2.10 FAPESP — 1 record
+
+Único registro: ESALQ-USP, "Avaliação de potencial de aprimoramento e expansão de políticas públicas favoráveis à implementação..." (Auxílio). El recorrido sábado de fuentes latinoamericanas explica esta sub-representación: FAPESP, ANID y CAPES/CNPq tienen APIs frágiles o datasets bulk pesados, y la rutina solo logró capturar un registro. **Espacio donde la rutina debe afinarse**.
 
 ---
 
-## 3. Lectura por cluster temático
+## 3. Mapa geográfico revisado
 
-### Cluster A — Propiedad y tierra (cluster_a_property + cluster_a_land_tenure + cluster_a_land_governance) | 11 hits únicos
+### 3.1 América Latina — 242 records relevantes
 
-**Lo que está funcionando**:
+Distribución por subregión y por fuente:
 
-- **Reformulaciones teóricas explícitas de la noción de propiedad**: *Land, Property and Spatial Justice in International Law* (UCD, 853514) y *Beyond Property: Law and Land in the Iberian World* (Hannover, 101000991) son los dos modelos prototípicos. Ambos parten de una crítica al concepto canónico de propiedad y construyen un programa empírico-doctrinal alrededor.
-- **Commons como alternativa de gobernanza**: *SharedSeas* (Bonn, 101164978) y *Pastoral Life in Common* (Aarhus, 101146266) sostienen que los commons son tecnología jurídica viable y escalable. Esta es una línea que conecta con tradición Ostromiana pero la actualiza.
-- **Tenencia comunal indígena en escenarios extractivos**: *RIVERS* (UGent, 804003) sobre ontologías indígenas del agua e *IberLAND* sobre regímenes de tenencia coloniales son los referentes obligatorios para cualquier proposal sobre tierra comunal en LatAm.
-- **Land grabbing en clave de justicia distributiva**: *Farming as Equals* (Leiden, 101205160) muestra que la filosofía política normativa también es financiable en MSCA si se conecta con CAP y políticas concretas.
+| País / región | n ≥0.5 | Fuentes principales |
+|---|---:|---|
+| Brasil | 89 | UKRI 41, Ford 24, CORDIS 10, IDRC 8 |
+| Colombia | 42 | UKRI 14, IDRC 11, Ford 6, OSF 5 |
+| Perú | 37 | UKRI 12, IDRC 9, Ford 6, OSF 4 |
+| Bolivia | 33 | UKRI 8, IDRC 9, CORDIS 4, Ford 4 |
+| Ecuador | 21 | IDRC 9, UKRI 5, Ford 4 |
+| México | 17 | Ford 5, UKRI 4, OSF 3, CORDIS 3 |
+| Honduras | <10 | Ford COPINH, OSF |
+| Guatemala | <10 | IDRC, Ford |
+| Argentina | <15 | IDRC (litio), CORDIS, UKRI |
+| Chile | <15 | IDRC, CORDIS, OSF, ANID 0 |
+| Caribe | <10 | UKRI (Spanish Caribbean), IDRC |
 
-**Vacíos identificados**:
-- Casi ninguna adjudicación toca **urban land tenure en LatAm** (BLUEPRINTS en Yakarta está cerca, pero no entra a urbanismos latinoamericanos).
-- **Property + climate adaptation**: solo VIZPROP (Birzeit) se acerca al conectar conflictos de propiedad con cambio climático en MENA. La intersección permanece sub-explorada.
-- **Comparativos LatAm-UK**: ningún proyecto tiene esta arquitectura comparada; es exactamente el ángulo de Procasur/perfil del investigador.
+Cada uno de estos países está bien representado. **El hueco real es Centroamérica más allá de Honduras y Guatemala** (no hay registros sobre El Salvador, Nicaragua, Panamá rural). Eso sigue siendo válido del reporte previo.
 
-### Cluster B — Clima y ambiente con interfaz jurídica/territorial | 12 hits
+### 3.2 Reino Unido — 339 records relevantes
 
-**Lo que está funcionando**:
+Distribución:
+- Inglaterra como objeto: 61.
+- Escocia: 60 (incluye comunidades, land reform, community land rights).
+- Gales: 34.
+- UK como conjunto: 375 cuando se cruzan países UK.
 
-- **Migración climática + gobernanza**: 4 proyectos (GENDEREDCLIMATEMIG, HABITABLE, PANICOCENE, Migration as L&D). Este nicho está **saturado** — entrar requiere ángulo muy distintivo (género, narrativas mediáticas, loss & damage no-económico).
-- **Just transition con anclaje territorial**: JUSTLANDING (Padova, MSCA) y JUSTLAND tendrá precedente, pero es la única implementación rigurosa de "land justice in renewable energy"; **hueco abierto para LatAm**.
-- **Conservación, fronteras y green growth**: *GreenFrontier* (Wageningen, 101161589) abre el ángulo crítico — la conservación estricta como mecanismo de desposesión interna en Europa. Aplicable a LatAm (parques nacionales, ecological fiscal transfers, REDD+).
-- **CCS y carbon governance**: PluriCarb (Copenhagen) es la única adjudicación sobre regulación transfronteriza de captura de carbono. Espacio reciente y técnicamente exigente.
-- **Modelización de uso del suelo + governance**: LAMASUS (Varsovia) está en el límite del perfil; sirve más como infraestructura de datos que como referencia conceptual.
+**UKRI dominate**: 312 de los 339. El espacio comparado UK–LatAm y UK doméstico estaba presente todo el tiempo — solo el reporte anterior lo declaró ausente erróneamente.
 
-**Vacíos identificados**:
-- **Cambio climático + property theory** explícito como agenda integrada: nadie. Esta es la franja "propiedad como infraestructura sociolegal de la adaptación" donde un proyecto distintivo podría posicionarse.
-- **Reasentamiento climático rural en LatAm**: ningún proyecto. Solo PANICOCENE (representación mediática) y Migration as L&D (Bangladesh) tocan algo análogo.
-- **Litigios climáticos territoriales**: Strategic Litigators (Tilburg) los incluye como caso, pero no hay proyecto dedicado a litigios climáticos sobre derecho de propiedad o tenencia.
-
-### Cluster C — Teoría y método sociolegal | 4 hits
-
-**Lo que está funcionando**:
-
-- *Land, Property and Spatial Justice* (UCD): legal geography como marco.
-- *LeGo — Legal Governmentality* (Berna): legal consciousness aplicada a activismo climático en UK + Alemania. Mixed method con antropología política, geografía y critical legal studies. Es el modelo metodológico más cercano a un sociolegal "puro" en este corpus.
-- *Farming as Equals* (Leiden): filosofía política normativa.
-- *Strategic Litigators* (Tilburg, promovido en consolidación de hoy): sociolegal aplicada a litigios transnacionales sobre tierra y extractivismo.
-
-**Vacíos**:
-- **Legal consciousness rural**: ninguno. Hay legal consciousness urbana de activistas (LeGo) pero no de campesinos/comunidades en disputas de tenencia. Esto es exactamente el espacio donde una propuesta latinoamericanista puede posicionarse con fuerza.
-- **Critical property theory** desde tradición decolonial latinoamericana (Mariátegui, Maldonado-Torres, Cusicanqui, Segato, Rivera Cusicanqui aplicadas a propiedad): hueco. Las referencias decoloniales en el corpus están aplicadas a infraestructura (Roads2SUSTAINABILITY) y agua/ontologías (RIVERS), no a propiedad como categoría.
-
-### Cluster D — Adyacentes con componente jurídico-territorial | 8 hits
-
-- **Extractivismo**: *RIVERS* (Colombia), *S-OIL* (Sur global), *IberLAND*, *UNWIND* (eólica como extractivismo cultural), *Strategic Litigators*.
-- **Desarrollo rural / pastoralismo**: *HI-LANDeS* (Bolivia/Chile), *TransRein* (Sami), *LANDRESPONSE* (Sahel), *PLACE* (commons pastorales).
-
-Aquí lo notable es la **fuerte presencia de pastoralismo y sociedades indígenas septentrionales** (Sami, Andes, Sahel). LatAm rural-andino está bien representado por HI-LANDeS, pero **rural mexicano, centroamericano y brasileño tienen presencia mínima** más allá del proyecto de mercados domésticos en Brasil.
+### 3.3 Otras geografías relevantes
+- **África**: 136 records (Sudáfrica 39, Kenia 28, Uganda 16, Ghana, Zimbabwe, Tanzania, Sahel).
+- **India**: 35 records (urbanización agraria, derechos territoriales).
+- **Indonesia / Sudeste asiático**: 21+ (BLUEPRINTS Jakarta, Chiang Mai).
+- **Sur global como categoría**: 110.
 
 ---
 
-## 4. Mapa geográfico
+## 4. Tres ángulos estratégicos revisados
 
-| Región / país | Proyectos | Observación estratégica |
-|---|---|---|
-| América Latina (genérico) | 7 | bien representada como objeto |
-| Brasil | 2 (101000991 parcialmente, 101162844) | mercados domésticos + historia colonial |
-| Colombia | 1 (804003) | agua + ontologías indígenas |
-| Bolivia/Chile (Andes) | 1 (101065205) | historia rural más-que-humana |
-| Amazonía occidental | 1 (101163633) | infraestructura + decolonial |
-| México | 1 (101076072 parcialmente) | migración climática + género |
-| Sahel africano | 1 (101054410) | desposesión, jihadismo, migración |
-| MENA | 1 (101106688) | propiedad + dispossession |
-| Sudeste asiático | 1 (101230437) | demoliciones urbanas |
-| Sami / Fennoescandia | 2 (101124895, 101161789) | pastoralismo, derechos indígenas |
-| Periferias europeas | 2 (101060423, 101161589) | conservación, modelización |
-| UK doméstico | 1 (101105719) parcial | media framing — no land law |
-| Reino Unido land law | 0 | **HUECO** |
-| Centroamérica | 0 | **HUECO** |
-| Caribe | 0 | **HUECO** |
+Las tres líneas ya identificadas en el reporte previo siguen siendo válidas; las refinaciones que añade el corpus completo son:
 
-**Hueco más estratégico para el perfil**: comparado UK-LatAm sobre tenencia y cambio climático. Ningún proyecto del corpus toca este eje, y British Academy + Leverhulme (Thursday) tradicionalmente financian este perfil; la rutina aún no los ha recorrido.
+### 4.1 Ángulo A — "Propiedad como infraestructura sociolegal de la adaptación climática rural en LatAm"
+- **Vehículos óptimos por orden de fit**: (i) ERC Starting Grant (host UE), (ii) British Academy Knowledge Frontiers (UK PI + LatAm CoI), (iii) MSCA Global Fellowship (host UE + secondment LatAm), (iv) ESRC Research Grant si la afiliación es UK.
+- **Hosts con afinidad temática confirmada**: LSE (Paprocki), UCL Geography, Manchester GDI, Sussex IDS, Tilburg, Hannover (IberLAND), UCD (Land Property Spatial Justice), UCLouvain, Wageningen.
+- **Aliados LatAm operativos**: DAR Perú, Observatorio Ciudadano Chile, APOINME Brasil, RIMISP, SEPIA Perú, NRGI, ILC.
+- **Casos sugeridos**: Chile (sequía + predios pequeños zona central) + Colombia (post-acuerdo + formalización rural) + UK doméstico (Highland clearances modernas / Welsh land reform) como eje comparado.
 
----
+### 4.2 Ángulo B — "Land justice en transiciones energéticas latinoamericanas"
+- **Antecedentes ya en corpus**: JUSTLANDING (Padova), British Academy Knowledge Frontiers "Green precarity" (Scotland + LatAm), Ford APOINME (transición energética justa Brasil), IDRC litio en territorios indígenas (Argentina/Chile/Bolivia), Manchester Met "Grassroots organizing for a just energy transition".
+- **Vehículos óptimos**: (i) British Academy Knowledge Frontiers (UK + LatAm), (ii) MSCA PF en Padova/UCD/Bonn, (iii) IDRC Democratic and Inclusive Governance (host LatAm), (iv) ERC StG.
+- **Casos sugeridos**: México (Istmo de Tehuantepec, eólica), Chile (litio en salares + solar en norte), Brasil (eólica nordeste + conflicto quilombola), Honduras (hidroeléctricas y caso COPINH como historia hostil).
 
-## 5. Patrones metodológicos
+### 4.3 Ángulo C — "Legal consciousness en conflictos rurales de tenencia"
+- **Antecedentes ya en corpus**: LeGo (Berna, activismo climático urbano), East Anglia "Everyday lawfare" (legalismo autoritario), VITAE Karlova (ontologías indígenas Colombia), MARCEN Turku (legal inclusion theory Sami), IDRC "Access to Justice for Indigenous and Peasant Women Colombia/Guatemala".
+- **Vehículos óptimos**: (i) British Academy Mid-Career Fellowship o Wolfson, (ii) Leverhulme Early Career Fellowship o Research Project Grant, (iii) ESRC Research Grant, (iv) IDRC para proyecto con base LatAm.
+- **Casos sugeridos**: Chile (comunidades mapuche en disputa de predios + ley antiterrorista), Colombia (consejos comunitarios negros, resguardos indígenas, sentencias T- de la Corte Constitucional), Brasil (quilombolas + lawscapes constitucionales — el corpus tiene un studentship AHRC sobre exactamente este tema), comparativo UK (Highland Clearances y Crofters Acts en lectura crítica).
 
-1. **Diseño comparado multipaís**: prácticamente todos los proyectos tienen 2–4 casos. Single-country designs casi no existen.
-2. **Mixed methods con dominancia cualitativa**: etnografía + doctrinal + análisis documental. La proporción cuantitativa pesada solo aparece en LAMASUS (modelización) y el proyecto brasileño (citizen science + life cycle).
-3. **Co-producción y participación**: explícita en BLUEPRINTS, Roads2SUSTAINABILITY, HI-LANDeS, VIZPROP, Pastoral Life. Es **requisito de facto** en MSCA con secondment en ONG y en ERC en LatAm/Sur global.
-4. **Marcos teóricos nombrados con sigla**: cada proyecto inventa o despliega una sigla teórica (land-sensitive just transition, infrastructural political ecology, bleak optimism, more-than-human histories, more-than-human futures, legal governmentality, interlegal translation, virtual proof of existence). Esto es estrategia de visibilidad: **los paneles ERC premian la sigla teórica reconocible**.
-5. **Output mix estándar**: 2–4 artículos peer-reviewed + policy briefs + plataforma web + workshops comunitarios. Para LatAm, conexión con ONG operativa o plataforma de datos (Land Portal, Agua Sustentable, IPES-Food) suma puntos.
-6. **Decolonial methodology como diferenciador**: Roads2SUSTAINABILITY lo monetiza explícitamente como innovación reproducible. Esto es replicable para propuestas LatAm.
+### 4.4 Ángulo D (nuevo) — "Critical property theory in coloniality and digital enclosures"
+- **Antecedentes en corpus**: Tom Cowan (Nottingham, Philip Leverhulme Prize 2025 — *agrarian city-making* en India), IberLAND (Hannover), VIZPROP (Birzeit — "proof of existence" digital), British Academy Wolfson "Digital Enclosures: Automating Property in Contemporary Urban India" (Nottingham), Cowan/Sussex pos-colonial scholarship.
+- **Vehículo óptimo**: Leverhulme Research Project Grant + ERC AdG si carrera consolidada; Wolfson Fellowship o British Academy Mid-Career para early-mid career.
+- **Esta línea no estaba en el reporte previo**. Su emergencia en el corpus completo es un descubrimiento estratégico: hay un cluster activo y bien financiado alrededor de "digital property" y "post-colonial agrarian urbanisation" que conecta directamente con el perfil sociolegal crítico latinoamericanista.
 
 ---
 
-## 6. Recomendaciones estratégicas
+## 5. Top picks transversales — los proyectos más relevantes por afinidad temática
 
-### 6.1 Tres ángulos diferenciados con buena ventana de éxito
+Los siguientes 30 proyectos constituyen el núcleo de referencias bibliográficas, posibles colaboraciones y plantillas de propuesta que el investigador debe internalizar antes de iniciar redacción de cualquier proposal.
 
-**Ángulo A — "Propiedad como infraestructura sociolegal de la adaptación climática rural en LatAm"**
-- Sintetiza Cluster A (property theory) + Cluster B (climate-land) + Cluster C (legal geography).
-- Diferenciador frente al corpus: ningún proyecto integra teoría crítica de propiedad con adaptación climática rural. PANICOCENE hace narrativa mediática; HI-LANDeS hace historia más-que-humana; VIZPROP hace dispossession en MENA. Espacio limpio.
-- Vehículo natural: **ERC Starting Grant** (próxima ventana ~jul-oct 2026) o **MSCA Global Fellowship** con secondment en universidad latinoamericana.
-- Casos sugeridos: comparativo Chile (zona central, sequía y predios pequeños) + Colombia post-acuerdo (formalización rural) + un caso UK (Welsh / Highland land reform) para el eje comparado.
+### 5.1 Property theory + critical legal studies (perfilísimo)
 
-**Ángulo B — "Land justice en transiciones energéticas latinoamericanas"**
-- Adapta el marco JUSTLANDING (Padova) al contexto latinoamericano. Padova trabaja Francia + Italia.
-- Diferenciador: NDC latinoamericanos hacia 2030 + boom de proyectos solares y eólicos + conflictos territoriales con comunidades indígenas y campesinas. JUSTLANDING ya validó el marco en UE; aplicarlo en LatAm es paso lógico.
-- Vehículo: **MSCA PF** con host en Padova o similar + secondment en universidad/ONG latinoamericana (BARN-Argentina, FLACSO-Chile, OXFAM-LatAm, Land Portal).
-- Casos sugeridos: México (Istmo de Tehuantepec), Chile (proyectos solares en norte), Brasil (eólica en Nordeste y conflicto quilombola).
+1. **cordis:853514 — Land, Property and Spatial Justice in International Law** | UCD | ERC StG €1.5M | 2020–2026. **El referente teórico maestro**. Reconceptualiza propiedad en derecho internacional cruzando HR + ambiente + investment + cultural heritage.
+2. **cordis:101000991 — IberLAND: Beyond Property** | Hannover | ERC CoG €1.98M. Historia descentrada de propiedad imperios ibéricos, 6 casos, LatAm incluida.
+3. **ukri_gtr:2927515 — The field of senses and the senses over the field: Rethinking Lawscapes for Constitutional land-disputes in Brazil** | AHRC Studentship. Marco *lawscapes* aplicado al Supremo brasileño en disputas de tierra. **Tesis doctoral en curso — leer y posiblemente contactar al investigador**.
+4. **leverhulme:plp-2025-cowan — Philip Leverhulme Prize Tom Cowan** | Nottingham | £100K 2025–2028. *Agrarian city-making*: digitización de propiedad rural en India.
+5. **british_academy Wolfson — Digital Enclosures: Automating Property in Contemporary Urban India** | Nottingham £130K.
+6. **nsf — EAGER: The Sociolegal Dynamics of Property in Post-Disaster Contexts** | UC Irvine $28K, Cultural Anthropology. **El más cercano al perfil del investigador en todo el corpus**.
 
-**Ángulo C — "Legal consciousness en conflictos rurales de tenencia"**
-- Adapta LeGo (Berna) que estudia activistas climáticos urbanos europeos al espacio rural latinoamericano.
-- Diferenciador: aplicar legal consciousness a comunidades campesinas / indígenas en disputas de tenencia. Conecta con tradición de Sally Falk Moore, Sally Engle Merry, Boaventura de Sousa Santos.
-- Vehículo: **British Academy Global Professorships** o **Leverhulme International Academic Fellowships** (la rutina los recorrerá jueves) + complementario MSCA PF.
-- Casos sugeridos: Chile (mapuche), Colombia (consejos comunitarios negros, resguardos indígenas), Brasil (quilombolas, MST), comparativo UK (commons / Highland clearances historicas).
+### 5.2 Tenencia, dispossession y movimientos territoriales LatAm
 
-### 6.2 Recomendaciones de posicionamiento
+7. **idrc:110036 — Strategies for climate defenders and Indigenous peoples' rights in the Amazon** | DAR Perú CAD$1.05M. Brasil/Colombia/Perú, marco Escazú.
+8. **idrc:105303 — Land Seizures in Northern Colombia and their effect on the Peasant Movement** | IDRC | Colombia.
+9. **idrc:106685 — Access to Justice for Indigenous and Peasant Women in Colombia and Guatemala**.
+10. **cordis:101054410 — LANDRESPONSE** | NMBU | ERC AdG €2.09M. Sahel pero plantilla transferible.
+11. **ukri_gtr:ES/T007540/1 — Territory, Dispossession and Resistance in the Black Spanish Caribbean** | ESRC Fellowship £97K. Marronage colombiano + UK comparado.
+12. **ukri_gtr:2919374 — Collective Protection of Women Human Rights Defenders in Quilombola Communities** | ESRC Studentship. Brasil.
+13. **ford — APOINME (varios)** | $200K–$470K. Articulación indigena Brasil + just energy transition.
+14. **ford — COPINH** | Honduras $300K. Autonomía Lenca y defensa territorial.
 
-1. **Empaquetar una sigla teórica propia**: el panel ERC reacciona bien a marcos teóricos nombrados. Algo del tipo *"Sociolegal property infrastructures"* o *"Land-aware climate adaptation"* o *"Pluralegal adaptation"*. Validar en seminario antes de someter.
-2. **Conectar con un host institucional de la lista**: Tilburg (Strategic Litigators), Leiden (Farming as Equals), Padova (JUSTLANDING), UGent (RIVERS, HI-LANDeS), Hannover (IberLAND), UCD (Land Property Spatial Justice) son los nodos europeos donde un perfil latinoamericanista en propiedad sociolegal tendría inmediata afinidad temática y supervisor competente.
-3. **Adjuntar una ONG o plataforma operativa**: Land Portal (UN Digital Public Good), Agua Sustentable, IPES-Food, GRAIN, Oxfam Land Rights, CIFOR-ICRAF. Es prácticamente requisito de facto para MSCA con secondment.
-4. **Diseñar 3 países como mínimo**: cualquier diseño de 1 país tiene baja probabilidad de pasar; el mínimo viable es 2 países + 1 nivel transnacional (foro internacional, organismo, mecanismo).
-5. **Incluir output de policy nombrado**: vincular explícitamente la propuesta con una política identificada (CAP, REDD+, Acuerdo de Escazú, Política Nacional de Reforma Agraria, marco Cartas Magna). Los paneles valoran el "pathway to impact".
-6. **Componente decolonial / co-creación con comunidades**: explicitar metodología decolonial como innovación reproducible (Roads2SUSTAINABILITY mostró el camino).
+### 5.3 Climate × property × adaptation
 
-### 6.3 Qué NO repetir (saturación o falsos positivos)
+15. **leverhulme:plp-2025-paprocki — Philip Leverhulme Prize Kasia Paprocki** | LSE £100K 2025–2028. Political ecology of climate adaptation y agrarian change. **Posible mentora académica**.
+16. **british_academy:KF25_100409 — 'Green' interventions risk exacerbating existing inequalities** | Scotland + LatAm £299K Knowledge Frontiers. Marco *green precarity*. **Antecedente más cercano a Ángulo A en el corpus**.
+17. **british_academy — Climate Stress, Housing Precarity, and Health Inequities: Reterritorialisation Practices** | Queen Mary £294K Knowledge Frontiers.
+18. **british_academy — Tropical Peatland Climate Resilience** Knowledge Frontiers 2021. Score 0.90.
+19. **ukri_gtr:UKRI862 — Indigenous Peoples Observatory Network (IPON)** | Leeds £474K NERC. Argentina/Bolivia/Perú/India + África.
+20. **cordis:101284632 — JUSTLANDING** | Padova MSCA PF €262K. Land-sensitive just transition.
+21. **idrc — Adaptation to Climate Change and Equity in Rural Colombia: the Role of Water Governance**.
+22. **idrc — Impacts of the lithium industry in Indigenous territories of Argentina, Chile, Bolivia** | Observatorio Ciudadano CAD$950K.
 
-- "Climate migration" como tema central sin diferenciador agudo: 4 proyectos activos, espacio muy ocupado.
-- "Just transition" sin anclaje en tierra/tenencia/propiedad: cayó como falso positivo en la consolidación de hoy (SSH CENTRE, TANDEM, GovLoss-EU, ENVIJUST-WB).
-- "Legal pluralism" puramente conceptual sin caso empírico territorial: REMFORCE cayó por exactamente eso.
-- "Conservation + community rights" en periferias europeas: GreenFrontier ya domina ese espacio.
+### 5.4 Legal pluralism, indigenous ontologies, decolonial
 
----
+23. **cordis:804003 — RIVERS** | UGent ERC StG €1.5M. Ontologías indígenas del agua, Colombia + Nepal + ONU.
+24. **cordis:101163633 — Roads2SUSTAINABILITY** | St Andrews ERC StG €1.37M. Decolonial methodology Western Amazon.
+25. **cordis:101275697 — VITAE** | Karlova MSCA PF €233K 2026–2029. Definiciones de "vida" + ontologías Embera/Misak/Kogi Colombia. **Marco teórico para Ángulo D**.
+26. **british_academy — Everyday lawfare: what can we learn about authoritarian legalism from below?** | East Anglia £140K Mid-Career 2026. Legal consciousness aplicado a legalismo autoritario.
+27. **cordis:101217893 — LeGo Legal Governmentality** | Berna ERC StG €1.5M. Legal consciousness aplicada a climate activism. Plantilla metodológica.
+28. **british_academy — River Restoration as Decolonial Transition** | Aberdeen £9K Small Research Grants 2025.
 
-## 7. Fichas de los 27 proyectos del corpus
+### 5.5 Land reform, commons, agrarian change
 
-Las fichas siguen ordenadas por relevance_score descendente. Cada una incluye el ángulo concreto para inspiración de propuesta.
-
-### Top tier (relevance_score 1.0) — 11 proyectos
-
-#### 7.1 cordis:853514 — Land, Property and Spatial Justice in International Law
-- **Scheme**: ERC Starting Grant | €1,500,000 | 2020–2026 | UCD (IE)
-- **Marco**: Reconceptualiza propiedad en derecho internacional cruzando derechos humanos, derecho ambiental, herencia cultural y derecho económico internacional, con énfasis en proyectos basados en tierra (extractivismo, inversión).
-- **Inspiración para propuesta**: arquitectura ejemplar para un proyecto que reconceptualice property — combinar doctrinal-internacional + análisis empírico de spatial justice. Si se piensa una propuesta sobre tenencia y derechos internacionales en Acuerdo de Escazú o UNDRIP en LatAm, esta es la primera referencia.
-
-#### 7.2 cordis:101000991 — Beyond Property: Law and Land in the Iberian World (1510-1850)
-- **Scheme**: ERC Consolidator | €1,983,193 | 2021–2026 | Leibniz Hannover (DE) | Geo: LatAm
-- **Marco**: Historia descentrada de la propiedad en imperios ibéricos; rechazo del marco "europeos inventaron + transplantaron"; 6 estudios de caso comparados.
-- **Inspiración**: si su propuesta tiene componente histórico-jurídico latinoamericano, este es el referente obligado. Conexión teórica con global legal history, decolonial perspectives, postcolonial studies. Citarlo posiciona la propuesta dentro de una conversación viva.
-
-#### 7.3 cordis:101054410 — LANDRESPONSE: Land Dispossession, Conflict, Migration in West African Sahel
-- **Scheme**: ERC Advanced | €2,095,696 | 2022–2027 | NMBU (NO) | Geo: Sahel
-- **Marco**: Desposesión rural → migración o resistencia violenta. Political ecology + critical agrarian studies + peace studies. Foco Mali como hub.
-- **Inspiración**: el modelo "land dispossession explica fenómeno político mayor" es transferible a LatAm (megaproyectos, desplazamiento, narcoeconomías). Para AdG con perfil senior, esta es la plantilla del éxito.
-
-#### 7.4 cordis:101162844 — Domestic markets and public policy for sustainable food systems: Brazil
-- **Scheme**: ERC Starting | €1,499,614 | 2025–2029 | UCLouvain (BE) | Geo: Brasil
-- **Marco**: mercados domésticos de alimentos en Brasil; combina supply chain data con tenencia de tierra, deforestación, política agrícola (PNAE). Cuantitativo intensivo.
-- **Inspiración**: muestra que un ERC StG puede tener foco país único si el caso es de importancia global. Brasil como anchor case es válido. Para una propuesta sobre tenencia + sostenibilidad alimentaria en LatAm, este es el partner natural.
-
-#### 7.5 cordis:101163633 — Roads to Sustainability: infrastructures of a sustainable future
-- **Scheme**: ERC Starting | €1,367,444 | 2025–2029 | St Andrews (UK) | Geo: Amazonía occidental
-- **Marco**: Political ecology de la infraestructura (caminos, ríos) en Amazonía occidental, con 16 investigadores indígenas y metodología decolonial reproducible.
-- **Inspiración**: modelo más limpio de cómo monetizar metodología decolonial como innovación. Para cualquier propuesta LatAm con componente comunitario indígena, este es el referente metodológico.
-
-#### 7.6 cordis:101164978 — SharedSeas: Amplifying ocean commons
-- **Scheme**: ERC Starting | €1,494,688 | 2025–2029 | Bonn (DE)
-- **Marco**: Commons como modelo escalable para gobernanza oceánica; teoriza pathways de amplificación.
-- **Inspiración**: aunque es oceánico, su arquitectura teórica (commons como solución escalable + WP de teoría + WP empírico + WP participativo + WP de impacto) es replicable para commons terrestres en LatAm.
-
-#### 7.7 cordis:101205160 — Farming as Equals: distributive justice and land grabbing
-- **Scheme**: MSCA PF | €232,916 | 2025–2027 | Leiden (NL)
-- **Marco**: Filosofía política normativa aplicada a land grabbing intra-UE bajo CAP; "farming as equals" como categoría distributiva.
-- **Inspiración**: prueba que un MSCA PF puede ser filosofía política pura si conecta con instrumento de política identificable. Aplicable a régimen agrario latinoamericano (Ley de Reforma Agraria mexicana, ITERRA brasileño, CONADI chileno).
-
-#### 7.8 cordis:101217893 — LeGo: Legal Governmentality, climate activism
-- **Scheme**: ERC Starting | €1,499,875 | 2026–2031 | Berna (CH)
-- **Marco**: Legal consciousness aplicada a criminalización del activismo climático en UK + Alemania. Mixed method con antropología política, geografía, sociomovimientos, critical legal studies.
-- **Inspiración**: la implementación más limpia de legal consciousness en el corpus. Plantilla para transferir el marco a conflictos rurales latinoamericanos.
-
-#### 7.9 cordis:101281742 — PluriCarb: Transnational carbon governance, CCS, North Sea
-- **Scheme**: MSCA PF | €263,393 | 2026–2028 | Copenhagen (DK)
-- **Marco**: Legal pluralism aplicado a CCS transfronteriza (Greensand DK + Northern Lights NO + Porthos NL). Doctrinal + sociolegal comparativo.
-- **Inspiración**: modelo de cómo encajar legal pluralism dentro de regulación técnica concreta. Replicable a regulación de captura de carbono en LatAm (Brasil emergente, México con CFE).
-
-#### 7.10 cordis:101065205 — HI-LANDeS: More-than-human histories of Andean rural landscapes
-- **Scheme**: MSCA PF | €226,694 | 2023–2026 | UGent (BE) + UTA Chile + Agua Sustentable Bolivia
-- **Marco**: Historia más-que-humana de paisajes rurales andinos; comunidades indígenas en Bolivia-Chile.
-- **Inspiración**: el ejemplo prototípico de MSCA Global Fellowship con secondment ONG. Modelo a calcar si su perfil encaja con la transición host europeo + universidad latinoamericana + ONG.
-
-#### 7.11 cordis:101284632 — JUSTLANDING: Local politics and land justice in EU renewable energy
-- **Scheme**: MSCA PF | €261,854 | 2026–2029 | Padova (IT) + INRAE FR + Land Portal placement
-- **Marco**: "Land-sensitive just transition"; etnografía comparada de proyectos fotovoltaicos en Gers (FR) + Veneto (IT).
-- **Inspiración**: el huevo de oro. Este marco es directamente transferible a LatAm. Si su propuesta es Ángulo B (sección 6.1), Padova + Land Portal son partners naturales. Tomar contacto con la fellow es alta prioridad.
-
-### Tier 0.85-0.95 — 3 proyectos
-
-#### 7.12 cordis:101060423 — LAMASUS: Land use modelling for sustainable governance
-- **Scheme**: HORIZON-CL6-2021-GOVERNANCE-01 | €4,995,355 | 2022–2026 | Varsovia (PL)
-- Cobertura: 17 socios. Modelización + governance multinivel.
-- **Uso para propuesta**: como infraestructura de datos referencial. No replicar, sino citar como dataset.
-
-#### 7.13 cordis:101200217 — S-OIL: End of Petroleum and Global South
-- **Scheme**: ERC Advanced | €2,496,500 | 2026–2031 | TNI (NL)
-- **Marco**: National Oil Companies en África, Asia, LatAm; etnografía multipaís + crítica de policy.
-- **Inspiración**: TNI como host de un AdG es señal de que critical policy research tiene espacio en ERC. Para perfil senior con agenda decolonial-extractivismo, este es el referente.
-
-#### 7.14 cordis:804003 — RIVERS: Indigenous water ontologies and legal pluralism
-- **Scheme**: ERC Starting | €1,498,446 | 2019–2026 | UGent (BE) | Geo: Colombia + Nepal + UN
-- **Marco**: Pluralegal encounters, ontological turn, derechos del agua. Casos Colombia, Nepal, sistema ONU.
-- **Inspiración**: la referencia indispensable para cualquier propuesta sobre derechos indígenas + tierra/agua + sistema internacional. Lieselotte Viaene y su equipo son interlocutores obligados.
-
-### Tier 0.70-0.80 — 4 proyectos
-
-#### 7.15 cordis:101124895 — TransRein: Reindeer pastoralism and indigenous governance
-- **Scheme**: ERC CoG | €1,989,816 | 2025–2029 | SLU (SE)
-- **Marco**: transición pastoral entre Sami; gobernanza indígena, common-pool resources.
-- **Inspiración**: marco transferible a pastoralismo andino (camélidos altiplánicos en Bolivia, Chile, Perú). Lectura comparativa Sami-Aymara es novedosa.
-
-#### 7.16 cordis:101076072 — GENDEREDCLIMATEMIG: Climate migration with gender lens
-- **Scheme**: ERC Starting | €1,495,733 | 2023–2028 | CNRS (FR) | Geo: México, Marruecos, Malasia + Noruega/Perú/Kenia
-- **Inspiración**: muestra que climate migration es financiable cuando se cruza con género y se eligen países middle-income. Si la propuesta tiene componente migración, este es el patrón.
-
-#### 7.17 cordis:101039648 — Strategic Litigators (promovido en consolidación)
-- **Scheme**: ERC Starting | €1,470,849 | 2022–2027 | Tilburg (NL)
-- **Marco**: Sociología del litigio estratégico; 4 casos: clima, large-scale land transfers, extractivismo, conservación.
-- **Inspiración**: Tilburg como host para proyectos sociolegales transnacionales. Para una propuesta sobre litigio territorial en LatAm, este es referente directo.
-
-### Tier 0.60-0.69 — 6 proyectos
-
-#### 7.18 cordis:869395 — HABITABLE: Climate, habitability, social tipping points
-- **Scheme**: H2020 | €6,779,900 | 2020–2024 | Addis Ababa University (ET) | 21 socios
-- **Inspiración**: gran consorcio H2020 donde una/un investigadora/or sociolegal podría entrar como WP-lead. Cerrado en 2024 pero proxy del próximo ciclo CL5.
-
-#### 7.19 cordis:101161789 — MARCEN: Indigeneity, transitional justice, Nordics
-- **Scheme**: ERC Starting | €1,498,109 | 2025–2029 | Turku (FI)
-- **Inspiración**: legal inclusion theory aplicable a LatAm (post-conflicto colombiano, reconocimientos indígenas constitucionales).
-
-#### 7.20 cordis:101209375 — Migration as L&D in Bangladesh
-- **Scheme**: MSCA PF | €230,184 | 2026–2028 | Viena (AT)
-- **Inspiración**: relevante por el marco loss & damage migración aplicado a hogares translocales. Transferible a Centroamérica.
-
-#### 7.21 cordis:101274498 — UNWIND: Wind imaginaries and just transition
-- **Scheme**: MSCA PF | €268,568 | 2027–2029 | UCD (IE)
-- **Inspiración**: muestra que humanidades ambientales también caben en MSCA si conectan con energía renovable. Replicable a estudios de imaginarios eólicos en Patagonia o Istmo de Tehuantepec.
-
-#### 7.22 cordis:101106688 — VIZPROP: Property conflicts in Palestine, Morocco, Tunisia
-- **Scheme**: MSCA PF | €279,120 | 2023–2026 | Birzeit (PS)
-- **Inspiración**: enfoque digital humanities + property rights. Plataforma colaborativa para reclamar derechos como tecnología sociolegal. Aplicable a comunidades indígenas latinoamericanas.
-
-#### 7.23 cordis:101171301 — Regaining liveability: emancipatory futures under climate risk
-- **Scheme**: ERC CoG | €1,997,558 | 2025–2030 | UKZN (ZA) | Geo: Sudáfrica, Australia, UK
-- **Inspiración**: ERC con host sudafricano y casos Sur + Norte. Modelo de Sur-Norte comparativo desde el Sur.
-
-### Tier 0.59-0.60 — 3 proyectos
-
-#### 7.24 cordis:101105719 — PANICOCENE: Media framing of climate migration
-- **Scheme**: MSCA PF | €334,224 | 2023–2027 | Durham (UK)
-- **Inspiración**: ángulo media-narratives en climate migration. UK como host MSCA para perfil latinoamericanista (US-Italy comparison).
-
-#### 7.25 cordis:101146266 — PLACE: Pastoral commons as relational
-- **Scheme**: MSCA PF | €230,774 | 2025–2027 | Aarhus (DK)
-- **Inspiración**: refunda commons via relaciones de género y parentesco; transferible a economías domésticas campesinas latinoamericanas.
-
-#### 7.26 cordis:101230437 — BLUEPRINTS: Large-scale demolitions and urban alternatives
-- **Scheme**: ERC CoG | €1,984,591 | 2026–2031 | Jakarta (ID) | Geo: UK, Etiopía, Indonesia
-- **Inspiración**: extraordinario ERC CoG con host indonesio. Modelo de cómo ERC puede ser dirigido desde Sur global con casos Norte+Sur.
-
-#### 7.27 cordis:101161589 — GreenFrontier: Conservation frontiers in European peripheries
-- **Scheme**: ERC Starting | €1,499,976 | 2024–2029 | Wageningen (NL)
-- **Inspiración**: trasladar el marco "frontera de conservación" a periferias latinoamericanas (Patagonia, Amazonía protegida, áreas REDD+). Crítica green growth aplicable casi de inmediato.
+29. **leverhulme:ecf-gartzou-katsouyanni — Land inequality and the politics of place in advanced democracies** | Oxford. Greece, Spain, UK. Modelo geoespacial + politico.
+30. **leverhulme:ecf-ouma-data-justice-land-struggles** | Manchester. Data justice + insurgent land registers Nairobi + Manchester.
+31. **ukri_gtr — Reversing the Gaze: Knowledge Stories and Struggles for Community Land Rights in Scotland** | Royal Agricultural University £221K. Land reform escocesa.
+32. **idrc — RIMISP: Core Support for Rural Development Research Phase 2** | LatAm. Plataforma operativa de rural development.
+33. **cordis:101205160 — Farming as Equals** | Leiden MSCA PF €233K. Distributive justice + land grabbing UE/CAP.
 
 ---
 
-## 8. Lo que aún no está en el corpus
+## 6. Limitaciones y siguientes pasos
 
-Para que el documento sea útil para planificación, hay que ser explícito sobre lo que **falta**:
+### 6.1 Limitaciones reconocidas
+- **Necesidad de re-corrida diaria 2026-06-29 a 2026-07-04**: la última corrida que llegó a `main` fue el 2026-05-21. Los registros posteriores están dispersos en ~30 ramas `claude/eager-darwin-*`. Hay que reactivar la rutina y la consolidación a main.
+- **295 registros con `needs_review` esperan revisión humana**. El Sunday consolidation pass de hoy sólo resolvió 6 (los del bootstrap CORDIS) por estar operando sobre un snapshot incorrecto.
+- **160 registros con score < 0.5 son ruido** que filtramos para este reporte pero que está presente en el corpus. Conviene depurarlo en consolidaciones futuras.
+- **FAPESP, ANID, CAPES/CNPq sub-representadas**: las fuentes latinoamericanas tienen APIs frágiles. Capturamos solo 1 registro FAPESP en total. Hay que reforzar los scrapers de fuentes LatAm.
+- **PI names mayormente ausentes**: la mayoría de los registros tienen `pi.name = null`. Esto es un gap en la fase de enriquecimiento; en una corrida futura deberíamos hacer un sweep retroactivo para llenar nombres de PIs en los registros UK e IDRC, que es donde el dato es más críticamente útil para contactar colaboradores.
 
-- **UKRI Gateway to Research (lunes)**: ESRC, AHRC, NERC. Allí caen los proyectos UK domésticos sobre land law, property theory, legal geography, rural sociology. **El hueco "Reino Unido doméstico" del cluster A se debe íntegramente a que esta fuente no ha sido recorrida**.
-- **British Academy + Leverhulme (jueves)**: Small Research Grants, Mid-Career, Global Professorships, Newton, Knowledge Frontiers, International Academic Fellowships, Philip Leverhulme Prizes. Aquí caen los proyectos sociolegales más cercanos al perfil del investigador, sobre todo los comparados UK-LatAm.
-- **NSF Award Search (miércoles)**: Cultural Anthropology, Geography and Spatial Sciences, Law and Science. Relevante para conexiones US-LatAm.
-- **Nuffield + Ford + OSF (viernes)**: fundaciones angloamericanas con foco social-justice. Ford y OSF son particularmente relevantes para investigación con foco en derechos territoriales latinoamericanos.
-- **IDRC + ANID + CAPES/CNPq (sábado)**: las fuentes latinoamericanas. Cualquier propuesta a una agencia LatAm requiere que esta fuente esté activa.
+### 6.2 Acciones recomendadas para el investigador
+1. **Antes del próximo ciclo MSCA (apertura abr–may 2026 + cierre sep 2026)**: contactar a los hosts identificados (UCD, Leiden, Tilburg, Padova, Karlova, Bonn) y al supervisor potencial (UC Irvine para NSF, LSE para Leverhulme).
+2. **Antes del próximo ciclo British Academy Knowledge Frontiers (apertura típica oct 2026)**: identificar 1 partner UK + 1 partner LatAm para co-aplicar.
+3. **Antes del próximo ciclo Leverhulme Early Career Fellowship**: definir host UK con tradición en geografía crítica / sociolegal y comprometer carta de apoyo.
+4. **Antes del próximo ciclo ERC StG (apertura ~jul 2026, cierre ~oct 2026)**: cristalizar la sigla teórica propia.
+5. **Leer y citar como referencias obligadas**: IberLAND, Land/Property/Spatial Justice (UCD), RIVERS (UGent), Roads2SUSTAINABILITY (St Andrews), Strategic Litigators (Tilburg), Paprocki Bangladesh, Cowan India.
+6. **Tomar contacto operativo** con: DAR Perú, RIMISP, Observatorio Ciudadano Chile, APOINME, NRGI, ILC, ICESCR, Land Portal.
 
-**Implicación**: la próxima semana de recorrido completo (lunes a sábado) debería multiplicar el corpus 4–6x y rebalancear la imagen del ecosistema. Las recomendaciones de la sección 6 son robustas para el segmento europeo pero deberán revisitarse cuando entren UKRI, British Academy y las fuentes latinoamericanas.
-
----
-
-## 9. Próximos pasos sugeridos
-
-1. **Antes del próximo ciclo MSCA (apertura abr-may 2026)**: identificar 1–2 hosts potenciales del listado (Tilburg, Leiden, Padova, UGent, Hannover, UCD, Wageningen) y abrir conversación de exploración.
-2. **Antes del próximo ciclo ERC StG (apertura jul-oct 2026)**: cristalizar la sigla teórica propia y validar con 2–3 lecturas críticas externas.
-3. **Reactivar la rutina de descubrimiento diario**: ejecutar Mon–Sat consecutivos para llenar el corpus con UKRI, NSF, BA+Leverhulme, Nuffield/Ford/OSF, y agencias latinoamericanas. Esto cambiará materialmente las recomendaciones.
-4. **Refinar el filtrado de relevancia** según lecciones de la consolidación del 2026-06-28 (registradas en `weekly_summary.md`): requerir keyword del Cluster A para confirmar matches Cluster B; capar Cluster C sin anclaje en tierra a 0.45; ponderar listas de casos en abstracts; añadir sinónimos regionales para LatAm.
-5. **Crear un seguimiento de PI/host**: una vez la rutina recolecte nombres de PI (la primera versión bootstrapeó solo institución), generar un mapa de personas con las que abrir conversaciones de colaboración.
-
----
-
-## 10. Apéndices
-
-### A. Resumen cuantitativo
-
-| Indicador | Valor |
-|---|---|
-| Total proyectos | 27 |
-| Por scheme | ERC StG: 10 · ERC CoG: 4 · ERC AdG: 2 · MSCA PF: 9 · CL6 governance: 1 · H2020 climate: 1 |
-| Score ≥ 0.90 | 11 |
-| Score 0.70–0.89 | 6 |
-| Score 0.50–0.69 | 10 |
-| Cluster_b_climate_land | 12 |
-| Cluster_a_property | 5 |
-| Cluster_d_extractives | 5 |
-| Cluster_a_land_tenure | 4 |
-| Cluster_d_rural_development | 4 |
-| Cluster_a_land_governance | 2 |
-| Cluster_b_just_transition | 2 |
-| Cluster_c_legal_consciousness | 2 |
-| Cluster_c_legal_geography | 1 |
-| Cluster_c_property_theory | 1 |
-| Sin tag temático | 2 |
-
-### B. Archivos relacionados en este repositorio
-
-- `normalized/corpus.jsonl` — corpus normalizado completo.
-- `normalized/by_cluster/*.jsonl` — vistas por cluster temático.
-- `runs/2026-04-21/run.json` — bootstrap CORDIS.
-- `runs/2026-06-28/run.json` — consolidación dominical de hoy.
-- `runs/2026-26/weekly_summary.md` — resumen semanal con auditoría de la consolidación.
-- `updates/2026-06-28.jsonl` — registro de cambios aplicados a 6 registros needs_review.
+### 6.3 Acciones técnicas pendientes en el repositorio
+1. Reactivar la rutina diaria con flujo de consolidación a `main` para detener la proliferación de ramas claude/eager-darwin-*.
+2. Hacer un sweep retroactivo de PI names para registros UKRI e IDRC.
+3. Mejorar scrapers de FAPESP, ANID, CAPES/CNPq.
+4. Procesar las 295 needs_review pendientes (estimado: 3–4 horas de revisión humana).
 
 ---
 
-*Documento generado el 2026-06-28 como cierre de la corrida dominical de consolidación de la rutina `awards-discovery-weekly`. El próximo ciclo de descubrimiento (lunes 2026-06-29 → sábado 2026-07-04) sumará UKRI, NSF, British Academy, Leverhulme, Nuffield, Ford, OSF, IDRC, ANID y CAPES/CNPq, lo que permitirá ampliar y rebalancear estas recomendaciones.*
+## 7. Apéndice cuantitativo
+
+### A. Distribución de score en el corpus relevante
+- ≥ 0.90: 126
+- 0.70–0.89: 697
+- 0.50–0.69: 412
+
+### B. Distribución por cluster temático
+- cluster_b_climate_land: 506
+- cluster_a_property: 263
+- cluster_a_land_governance: 213
+- cluster_d_rural_development: 186
+- cluster_a_land_tenure: 183
+- cluster_b_just_transition: 138
+- cluster_d_extractives: 125
+- cluster_c_property_theory: 68
+- cluster_c_legal_geography: 49
+- cluster_c_legal_consciousness: 32
+
+### C. Distribución por fuente
+- ukri_gtr: 789 registros totales, 719 relevantes (≥0.5)
+- cordis: 141 totales, 105 relevantes
+- osf: 124 totales, 107 relevantes
+- ford: 112 totales, 103 relevantes
+- idrc: 111 totales, 101 relevantes
+- british_academy: 71 totales, 58 relevantes
+- nsf: 33 totales, 29 relevantes
+- nuffield: 7 totales, 6 relevantes
+- leverhulme: 6 totales, 6 relevantes
+- fapesp: 1
+
+### D. Top 25 instituciones host UK por frecuencia (UKRI)
+Edinburgh 29 · Sheffield 24 · Exeter 24 · Leeds 24 · Newcastle 22 · UCL 21 · Cambridge 21 · LSE 19 · Cardiff 19 · Sussex 18 · East Anglia 18 · Bristol 17 · Manchester 16 · Birmingham 15 · Glasgow 14 · King's 13 · Queen Mary 10 · Warwick 8 · York 8 · Goldsmiths 8 · St Andrews 8 · Nottingham 7 · Aberdeen 7
+
+### E. Estadísticas de montos
+- GBP n=469, mínimo £5K, mediana £179K, máximo £10.7M.
+- EUR n=105, mínimo €158K, mediana €1.37M, máximo €15.2M.
+- USD n=232, mínimo $5K, mediana $200K, máximo $21.3M.
+- CAD n=26, mínimo $258K, mediana $880K, máximo $2.42M.
+
+---
+
+*Documento generado el 2026-06-30, corrigiendo y reemplazando la versión previa del 2026-06-28. La rutina `awards-discovery-weekly` requiere intervención técnica para consolidar las ramas residuales a `main` y completar los registros pendientes de revisión.*
