@@ -1,0 +1,24 @@
+{
+  "date": "2026-07-01",
+  "day_of_week": "wednesday",
+  "sources_processed": [
+    "nsf"
+  ],
+  "stats_per_source": {
+    "nsf": {
+      "raw": 1515,
+      "relevant_pre_filter": 54,
+      "relevant": 7,
+      "new": 7,
+      "updated": 0,
+      "errors": [],
+      "queries": 24,
+      "dropped_by_date": 341,
+      "notes": "initial NSF pass: 24-month lookback (2024-07-01+); scorer tightened twice to eliminate intellectual-property and climate-science-only false positives"
+    }
+  },
+  "total_new": 7,
+  "total_updated": 0,
+  "runtime_seconds": 134,
+  "notes": "First Wednesday run of this corpus; NSF had not been queried before. Scorer refined during run to demote 'intellectual property rights' and require an explicit legal/tenure/property anchor for Cluster B (climate) hits."
+}
