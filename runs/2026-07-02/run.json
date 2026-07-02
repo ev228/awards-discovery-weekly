@@ -1,0 +1,27 @@
+{
+  "date": "2026-07-02",
+  "day_of_week": "thursday",
+  "sources_processed": ["british_academy", "leverhulme"],
+  "stats_per_source": {
+    "british_academy": {
+      "raw": 1,
+      "relevant": 1,
+      "new": 1,
+      "updated": 0,
+      "errors": ["direct fetch of thebritishacademy.ac.uk returned HTTP 403 (Cloudflare bot-mitigation) on all attempts (curl and WebFetch with browser UA); relevant records reconstructed from third-party institutional press releases and search-engine snippets"],
+      "notes": "partial — canonical past-awards pages inaccessible from this container; only awards surfaced via institutional news pages could be normalized"
+    },
+    "leverhulme": {
+      "raw": 5,
+      "relevant": 2,
+      "new": 2,
+      "updated": 0,
+      "errors": ["direct fetch of leverhulme.ac.uk returned HTTP 403 (Cloudflare bot-mitigation); grant listings page not scrapable from this container"],
+      "notes": "partial — sourced from 2025 Philip Leverhulme Prize (Geography) via LSE and Nottingham press releases; Small Research Grants past-awards page inaccessible"
+    }
+  },
+  "total_new": 3,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Both Thursday sources (British Academy, Leverhulme Trust) sit behind Cloudflare and blocked all direct fetch attempts (curl, WebFetch, python+requests with Chrome UA). Records were reconstructed from institutional press releases (LSE, University of Nottingham) and search-engine result snippets for the 2025 Philip Leverhulme Prize (Geography category) and one BA/Wolfson Fellowship. Consider implementing a browser-based fetch (Playwright) or Wayback Machine mirror in future runs to unblock canonical past-awards pages."
+}
