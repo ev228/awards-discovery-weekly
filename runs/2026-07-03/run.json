@@ -1,0 +1,39 @@
+{
+  "date": "2026-07-03",
+  "day_of_week": "friday",
+  "sources_processed": [
+    "nuffield",
+    "ford",
+    "osf"
+  ],
+  "stats_per_source": {
+    "nuffield": {
+      "raw": 673,
+      "relevant": 1,
+      "new": 1,
+      "updated": 0,
+      "errors": [],
+      "notes": ""
+    },
+    "ford": {
+      "raw": 11,
+      "relevant": 10,
+      "new": 10,
+      "updated": 0,
+      "errors": [],
+      "notes": ""
+    },
+    "osf": {
+      "raw": 61,
+      "relevant": 52,
+      "new": 52,
+      "updated": 0,
+      "errors": [],
+      "notes": ""
+    }
+  },
+  "total_new": 63,
+  "total_updated": 0,
+  "runtime_seconds": 51.6,
+  "notes": "friday: nuffield + ford + osf"
+}
