@@ -1,0 +1,43 @@
+{
+  "date": "2026-07-04",
+  "day_of_week": "saturday",
+  "sources_processed": [
+    "idrc",
+    "anid",
+    "capes_cnpq"
+  ],
+  "stats_per_source": {
+    "idrc": {
+      "raw": 173,
+      "relevant": 131,
+      "new": 131,
+      "updated": 0,
+      "errors": [],
+      "notes": "DSpace discover API; deduplicated by idrc.project.number across 13 keyword queries"
+    },
+    "anid": {
+      "raw": 678,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "WP REST API returned 401 (auth required); WebFetch on concurso pages returned 403"
+      ],
+      "notes": "partial — FONDECYT Regular 2026 fallo PDF parsed (678 approved projects with PI/discipline/institution) but public documents lack project titles and abstracts, so schema-required abstract field cannot be populated. No records committed."
+    },
+    "capes_cnpq": {
+      "raw": 0,
+      "relevant": 0,
+      "new": 0,
+      "updated": 0,
+      "errors": [
+        "efomento.cnpq.br returned HTTP 426 (upgrade required); Sucupira / catálogo teses lacks awards endpoint; chamada resultado PDFs enumerate only PI names, not abstracts"
+      ],
+      "notes": "partial — CNPq chamadas indexed via gov.br public listing; project-level records with abstracts not exposed within the retrieval budget"
+    }
+  },
+  "total_new": 131,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "LATAM Saturday run. IDRC produced the vast majority of relevant records; ANID and CNPq public interfaces do not expose per-project abstracts within crawl budget. Recommend adding an OpenAlex cross-reference step for ANID/CAPES in a future revision."
+}
