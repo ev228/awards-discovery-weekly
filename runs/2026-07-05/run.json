@@ -1,0 +1,32 @@
+{
+  "date": "2026-07-05",
+  "day_of_week": "sunday",
+  "mode": "consolidation",
+  "sources_processed": [],
+  "stats_per_source": {},
+  "consolidation": {
+    "input_records": 32,
+    "needs_review_input": 6,
+    "records_removed": 5,
+    "records_field_updated": 3,
+    "records_tag_augmented": 2,
+    "records_kept": 27,
+    "needs_review_output": 0,
+    "removed_ids": [
+      "cordis:101069529",
+      "cordis:101069653",
+      "cordis:101149684",
+      "cordis:101222882",
+      "cordis:101265415"
+    ],
+    "updated_ids": [
+      "cordis:101039648",
+      "cordis:101281742",
+      "cordis:101161789"
+    ]
+  },
+  "total_new": 0,
+  "total_updated": 3,
+  "runtime_seconds": null,
+  "notes": "Sunday consolidation. Resolved 6 needs_review records (5 removed, 1 retained with upgraded score and enriched tags). Augmented thematic_tags on 2 previously-untagged high-score records. Regenerated normalized/by_cluster/*.jsonl from the rewritten corpus. Weekly summary written to runs/2026-W27/weekly_summary.md."
+}
