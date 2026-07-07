@@ -1,0 +1,143 @@
+{
+  "date": "2026-07-07",
+  "day_of_week": "tuesday",
+  "sources_processed": [
+    "cordis"
+  ],
+  "stats_per_source": {
+    "cordis": {
+      "raw": 519,
+      "unique_raw": 434,
+      "relevant": 76,
+      "new": 74,
+      "updated": 2,
+      "errors": [],
+      "per_query": [
+        {
+          "query": "\"land tenure\"",
+          "hits": 19,
+          "total_available": "19"
+        },
+        {
+          "query": "\"tenure security\"",
+          "hits": 25,
+          "total_available": "32"
+        },
+        {
+          "query": "\"communal land\"",
+          "hits": 25,
+          "total_available": "1012"
+        },
+        {
+          "query": "\"common property\"",
+          "hits": 25,
+          "total_available": "486"
+        },
+        {
+          "query": "\"land governance\"",
+          "hits": 25,
+          "total_available": "335"
+        },
+        {
+          "query": "\"land reform\"",
+          "hits": 25,
+          "total_available": "25"
+        },
+        {
+          "query": "\"agrarian reform\"",
+          "hits": 4,
+          "total_available": "4"
+        },
+        {
+          "query": "\"land titling\"",
+          "hits": 25,
+          "total_available": "42"
+        },
+        {
+          "query": "\"property rights\" AND (rural OR land OR indigenous OR agrarian)",
+          "hits": 23,
+          "total_available": "23"
+        },
+        {
+          "query": "\"land rights\"",
+          "hits": 25,
+          "total_available": "78"
+        },
+        {
+          "query": "\"indigenous land\"",
+          "hits": 25,
+          "total_available": "47"
+        },
+        {
+          "query": "\"climate\" AND \"land tenure\"",
+          "hits": 4,
+          "total_available": "4"
+        },
+        {
+          "query": "\"climate adaptation\" AND (land OR rural OR property)",
+          "hits": 25,
+          "total_available": "395"
+        },
+        {
+          "query": "\"climate displacement\"",
+          "hits": 25,
+          "total_available": "66"
+        },
+        {
+          "query": "\"climate migration\" AND (land OR rural)",
+          "hits": 25,
+          "total_available": "37"
+        },
+        {
+          "query": "\"just transition\" AND (rural OR land OR property)",
+          "hits": 25,
+          "total_available": "77"
+        },
+        {
+          "query": "\"legal geography\"",
+          "hits": 25,
+          "total_available": "44"
+        },
+        {
+          "query": "\"legal consciousness\"",
+          "hits": 9,
+          "total_available": "9"
+        },
+        {
+          "query": "\"legal pluralism\" AND (land OR rural OR indigenous)",
+          "hits": 10,
+          "total_available": "10"
+        },
+        {
+          "query": "\"critical property theory\"",
+          "hits": 25,
+          "total_available": "149"
+        },
+        {
+          "query": "\"property as\" AND (institution OR relation)",
+          "hits": 25,
+          "total_available": "3519"
+        },
+        {
+          "query": "\"food sovereignty\"",
+          "hits": 25,
+          "total_available": "41"
+        },
+        {
+          "query": "\"peasant\" AND (rights OR movement OR studies)",
+          "hits": 25,
+          "total_available": "26"
+        },
+        {
+          "query": "\"extractive industries\" AND (community OR territorial OR consent)",
+          "hits": 25,
+          "total_available": "250"
+        }
+      ]
+    }
+  },
+  "total_new": 74,
+  "total_updated": 2,
+  "runtime_seconds": null,
+  "notes": "Tuesday CORDIS sweep. First Tuesday run since corpus initialisation on 2026-04-21; window covered accumulated projects across 24 keyword queries over clusters A/B/C/D. Cluster B scoring tightened to require adaptation/governance/rights context, not raw climate+land co-occurrence."
+}
