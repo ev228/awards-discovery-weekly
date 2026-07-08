@@ -1,0 +1,21 @@
+{
+  "date": "2026-07-08",
+  "day_of_week": "wednesday",
+  "sources_processed": [
+    "nsf"
+  ],
+  "stats_per_source": {
+    "nsf": {
+      "raw": 290,
+      "relevant": 1,
+      "new": 1,
+      "updated": 0,
+      "errors": [],
+      "notes": "Wednesday NSF run. Window 2026-04-22 to 2026-07-08 (catch-up since first CORDIS run on 2026-04-21). 23 cluster keyword queries executed via NSF public API. Raw pool was NSF-wide (heavy STEM tilt: Earth Science, Ecology, Materials); local phrase-level regex filter left 1 record after excluding intellectual property, materials-property, real-estate, and soil-science false positives. Additional SBE-adjacent phrase sweeps (customary land, human geography, cultural anthropology, coupled human natural, environmental sociology, commons governance) surfaced no further matches — confirming that Q2-Q3 2026 NSF portfolio is genuinely thin on socio-legal property/land work."
+    }
+  },
+  "total_new": 1,
+  "total_updated": 0,
+  "runtime_seconds": null,
+  "notes": "Low volume day for NSF: 290 unique raw candidates across 23 keyword queries, 1 passed cluster+profile filter. That single award (Arctic Social Science, cumulative-impact framework for mining vs Indigenous land use in Greenland/Finland/Sweden) is a strong Cluster A/D match."
+}
